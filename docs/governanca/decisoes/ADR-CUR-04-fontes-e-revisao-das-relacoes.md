@@ -202,3 +202,39 @@ A obra W08 ("Tratado das Virtudes"), atribuída a Tomás de Aquino, tem identida
 - Estabilidade: impressões digitais medidas na `main` antes da alteração provam que as outras 20 obras, os outros campos de W08, as outras 41 classificações e os outros campos de Tomás são idênticos.
 - Prova de que os testes pegam mudanças: 11 mutações nos dados (título original de volta, faixa errada, fonte de W08, título de W07, título de outra obra, limite da nota removido, hipótese alternativa adotada, nota removida, tipo de Tomás, W08 retirada de uma relação, W08 retirada do registro de Tomás), todas reprovadas, mais uma mutação reprovada pelo E2E. A mutação de uma relação não se aplicou na primeira tentativa (lista em várias linhas) e foi refeita via JSON antes de ser contada.
 - Resultados: 357 testes unitários (25 arquivos), `tsc --noEmit`, build e 96 testes E2E (suíte completa, 4 workers, uma rodada). Ressalva: a suíte E2E tem instabilidade sob carga conhecida nesta máquina (na rodada equivalente da DH-T-03, 3 testes de outros arquivos falharam a 4 workers e passaram em série; a `main` também falha de forma intermitente). Uma rodada limpa não é evidência de estabilidade, e a CI e as Previews seguem como a barreira de validação. Na árvore integrada com a DH-T-03: 371 testes unitários (26 arquivos), `tsc` e build sem falhas e 97 testes E2E. A primeira rodada completa teve 2 falhas, que não foram capturadas por nome; as três rodadas seguintes passaram 97/97 (4 workers). Isso não é evidência de estabilidade.
+
+## Revisão por lotes (2026-12-07) — DEC-CUR-15: lote 1
+
+### Decisão humana
+
+- Avaliar as 189 relações em cinco lotes: gregos (49), orientais (35), estoicos e Cícero (29), Tomás e modernos de ética e política (27), demais (49).
+- Nível F1–F3 e justificativa individual, status `em_revisao`. Nenhuma relação passa a "validada".
+- O revisor registrado é "Responsável pelo produto (revisão editorial)". Não é revisão especializada.
+
+### Lote 1: Aristóteles, Platão e Sócrates
+
+- 49 evidências: 23 F1, 18 F2, 8 F3, nenhuma F4.
+- F3: Aristóteles em Paciência, Determinação, Fidelidade, Curiosidade, Diligência, Compromisso e Iniciativa; Platão em Amor.
+- Três dessas relações são a primeira referência da virtude no Documento 04 (Aristóteles em Diligência e Iniciativa; Platão em Amor). A prioridade não foi alterada.
+- Obras: *Ética a Nicômaco* (W01) e *A República* (W02); *Apologia*, *Mênon* e *O Banquete* descritas por extenso, sem cadastro em `works.json`.
+
+### Conferência das fontes e limites
+
+- Cada trecho citado foi localizado por busca textual nas traduções inglesas de domínio público de W. D. Ross e B. Jowett (classics.mit.edu). O nível atribuído é julgamento editorial.
+- Aristóteles é localizado por livro e capítulo. Platão é localizado por livro ou passagem, sem paginação Stephanus.
+- Nenhuma edição em português foi conferida.
+- Sócrates não deixou escritos: a fonte é o testemunho de Platão, e isso está registrado em cada evidência.
+- O campo "conceito relacionado" (Documento 14, §9.3) fica em branco e é pendência para a validação.
+- A justificativa genérica exibida na página de cada virtude não mudou: ela vem de `thinker-virtues.json`.
+
+### Efeito
+
+- Seleção do Conselho: nenhuma mudança. Os três arquivos de referência da seleção ficaram idênticos.
+- Interface: a página de Aristóteles, de Platão e de Sócrates mostra o nível de cada relação, quantas têm evidência registrada, que elas estão em revisão (nenhuma validada por especialista) e a legenda de F1 a F3. Texto aprovado em 07/12/2026: sem ele, a ressalva "referência cadastrada não é relação validada" (DH-T-12) sumiria dessas páginas.
+- Tamanho: o chunk do Conselho, carregado só nas rotas do Conselho, vai de 66,81 para 92,15 kB. O arquivo principal não muda (506,87 kB). Estimativa proporcional para as 189 relações: cerca de 100 kB de acréscimo no total. Medir de novo no fim.
+
+### Arquivos e testes (lote 1)
+
+- Alterados: `curadoria/evidencias.json`, `CouncilPages.tsx` (texto abaixo das virtudes), o inventário e seu gerador, quatro testes ajustados e um novo (`conselho-relacoes-lote1.test.ts`).
+- Resultados locais: 378 testes unitários (27 arquivos), typecheck, build e 97/97 testes E2E com 2 processos paralelos.
+- Ressalva: com o paralelismo padrão, as duas rodadas anteriores falharam nesta máquina (20 e depois 5 testes). Na primeira, uma falha era real (o teste DH-T-12-B esperava a ressalva que o lote fazia sumir) e foi corrigida. As demais envolviam tempo esgotado ou telas de Gita, exportação, jornada e segurança, e não tiveram causa individual apurada.

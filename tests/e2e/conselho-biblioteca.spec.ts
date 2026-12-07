@@ -101,6 +101,9 @@ test('tradição: recorte curatorial, não biografia, com autores relacionados',
 test('integrante e referência: tipo, universo e estado da fundamentação visíveis', async ({ page }) => {
   await page.goto('/conselho/pensadores/socrates');
   await expect(page.getByText('Pensador', { exact: true })).toBeVisible();
+  await expect(page.getByText('9 de 9 relações têm evidência registrada pela curadoria, em revisão: nenhuma foi validada por especialista.')).toBeVisible();
+  await expect(page.getByText('F3: interpretação curatorial.')).toBeVisible();
+  await page.goto('/conselho/pensadores/richard-feynman');
   await expect(page.getByText('ainda não foi avaliada pela curadoria')).toBeVisible();
   await expect(page.getByText('Não habilitado · não participa do Conselho')).toHaveCount(0);
   await page.goto('/conselho/pensadores/estoicismo');
@@ -250,6 +253,8 @@ test('DH-T-12-B: tradição, escola e corpus não são chamados de pensador nem 
   }
   await page.goto('/conselho/pensadores/aristoteles');
   await expect(page.getByText('relacionadas a este pensador na base, não de uma classificação do seu pensamento')).toBeVisible();
+  await expect(page.getByText('30 de 30 relações têm evidência registrada pela curadoria, em revisão')).toBeVisible();
+  await page.goto('/conselho/pensadores/richard-feynman'); // pessoa ainda sem avaliação: a ressalva continua
   await expect(page.getByText('valem para o integrante como um todo')).toBeVisible();
   await page.goto('/conselho/pensadores/william-james'); // legado não habilitado: fora desta decisão (DH-T-10), texto igual ao de antes
   await expect(page.getByText('Nenhuma obra registrada na base para este integrante')).toBeVisible();

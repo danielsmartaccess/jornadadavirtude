@@ -4,11 +4,11 @@
 
 | Campo | Valor |
 |---|---|
-| Decisão | DEC-CUR-08 (ver ADR-CUR-04) |
+| Decisão | DEC-CUR-08 e DEC-CUR-15 (ver ADR-CUR-04) |
 | Relações | 189 |
 | Status | 189 proposta |
-| Evidências F1–F4 preenchidas | 0 |
-| Revisor e data | Nenhuma relação revisada individualmente ainda |
+| Evidências F1–F4 preenchidas | 49 |
+| Revisor e data | 49 relações com revisão editorial registrada (em revisão, não validadas); 140 ainda não revisadas |
 
 ## Como ler
 
@@ -157,17 +157,17 @@ Colunas: P1–P4 = `relationType` do Documento 04; Doc. 04 = posição do autor 
 
 | ID | Autor | Virtude | P1–P4 | Doc. 04 | Fontes documentais | Obras | Fonte do autor | Justificativa | F | Status | Revisão | Especialista | Conceito | Revisor | Data |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| TV-V01-aristoteles | Aristóteles | V01 Prudência | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V01-aristoteles | Aristóteles | V01 Prudência | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V01-tomas-de-aquino | Tomás de Aquino | V01 Prudência | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W07, W08 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V01-platao | Platão | V01 Prudência | — | 3º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V01-platao | Platão | V01 Prudência | — | 3º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V01-daniel-kahneman | Daniel Kahneman | V01 Prudência | P3 | referência | DOC04-6 | W19 | disponível | específica | — | proposta | Baixa | não | — | — | — |
 | TV-V01-nassim-taleb | Nassim Taleb | V01 Prudência | — | referência | DOC04-6 | W21 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V02-socrates | Sócrates | V02 Sabedoria | — | 1º | DOC03-4, DOC04-5, DOC04-6 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V02-platao | Platão | V02 Sabedoria | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V02-aristoteles | Aristóteles | V02 Sabedoria | — | 3º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V02-socrates | Sócrates | V02 Sabedoria | — | 1º | DOC03-4, DOC04-5, DOC04-6 | — | identificada; metadados a conferir | genérica | F1 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V02-platao | Platão | V02 Sabedoria | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W02, W03 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V02-aristoteles | Aristóteles | V02 Sabedoria | — | 3º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V02-marco-aurelio | Marco Aurélio | V02 Sabedoria | — | referência | DOC03-4 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V03-aristoteles | Aristóteles | V03 Discernimento | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V03-socrates | Sócrates | V03 Discernimento | — | 2º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
+| TV-V03-aristoteles | Aristóteles | V03 Discernimento | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V03-socrates | Sócrates | V03 Discernimento | — | 2º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | F2 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V03-epicteto | Epicteto | V03 Discernimento | — | 3º | DOC04-5 | W04 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V03-daniel-kahneman | Daniel Kahneman | V03 Discernimento | P3 | referência | DOC04-6 | W19 | disponível | específica | — | proposta | Baixa | não | — | — | — |
 | TV-V03-donella-meadows | Donella Meadows | V03 Discernimento | — | referência | DOC04-6 | W20 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
@@ -176,85 +176,85 @@ Colunas: P1–P4 = `relationType` do Documento 04; Doc. 04 = posição do autor 
 | TV-V04-tradicoes-budistas | Tradições budistas | V04 Atenção | — | 2º | DOC03-4, DOC04-5 | W12 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V04-william-james | William James | V04 Atenção | — | 3º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | não | — | — | — |
 | TV-V04-musashi | Miyamoto Musashi | V04 Atenção | — | referência | DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
-| TV-V05-socrates | Sócrates | V05 Abertura intelectual | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
+| TV-V05-socrates | Sócrates | V05 Abertura intelectual | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | F2 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V05-john-stuart-mill | John Stuart Mill | V05 Abertura intelectual | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W15 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V05-karl-popper | Karl Popper | V05 Abertura intelectual | — | 3º | DOC03-4, DOC04-5, DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
-| TV-V06-platao | Platão | V06 Temperança | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V06-aristoteles | Aristóteles | V06 Temperança | P1 | 2º | DOC03-4, DOC04-5, DOC04-6 | W01 | disponível | específica | — | proposta | Baixa | não | — | — | — |
+| TV-V06-platao | Platão | V06 Temperança | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W02, W03 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V06-aristoteles | Aristóteles | V06 Temperança | P1 | 2º | DOC03-4, DOC04-5, DOC04-6 | W01 | disponível | específica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V06-tomas-de-aquino | Tomás de Aquino | V06 Temperança | — | 3º | DOC03-4, DOC04-5, DOC04-6 | W07, W08 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V06-marco-aurelio | Marco Aurélio | V06 Temperança | — | referência | DOC04-6 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V07-seneca | Sêneca | V07 Paciência | — | 1º | DOC04-5, DOC04-6 | W05 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V07-marco-aurelio | Marco Aurélio | V07 Paciência | — | 2º | DOC03-4, DOC04-5 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V07-tradicoes-budistas | Tradições budistas | V07 Paciência | — | 3º | DOC03-4, DOC04-5 | W12 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V07-aristoteles | Aristóteles | V07 Paciência | — | referência | DOC03-4 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V07-aristoteles | Aristóteles | V07 Paciência | — | referência | DOC03-4 | W01 | disponível | genérica | F3 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V08-epicteto | Epicteto | V08 Serenidade | — | 1º | DOC04-5, DOC04-6 | W04 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V08-seneca | Sêneca | V08 Serenidade | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W05 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V08-marco-aurelio | Marco Aurélio | V08 Serenidade | — | 3º | DOC03-4, DOC04-5 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V08-lao-tse | Lao-Tsé | V08 Serenidade | — | referência | DOC04-6 | W10 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V08-tradicoes-budistas | Tradições budistas | V08 Serenidade | — | referência | DOC03-4 | W12 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V08-estoicismo | Estoicismo | V08 Serenidade | — | referência | DOC03-4 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |
-| TV-V09-aristoteles | Aristóteles | V09 Moderação | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V09-platao | Platão | V09 Moderação | — | 2º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V09-aristoteles | Aristóteles | V09 Moderação | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V09-platao | Platão | V09 Moderação | — | 2º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V09-confucio | Confúcio | V09 Moderação | — | 3º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V09-lao-tse | Lao-Tsé | V09 Moderação | — | referência | DOC04-6 | W10 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V10-platao | Platão | V10 Autodomínio | — | 1º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V10-platao | Platão | V10 Autodomínio | — | 1º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V10-epicteto | Epicteto | V10 Autodomínio | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W04 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V10-marco-aurelio | Marco Aurélio | V10 Autodomínio | — | 3º | DOC03-4, DOC04-5 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V10-aristoteles | Aristóteles | V10 Autodomínio | — | referência | DOC03-4 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V10-aristoteles | Aristóteles | V10 Autodomínio | — | referência | DOC03-4 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V11-tradicoes-budistas | Tradições budistas | V11 Equanimidade | — | 1º | DOC03-4, DOC04-5 | W12 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V11-bhagavad-gita | Bhagavad Gita | V11 Equanimidade | — | 2º | DOC03-4, DOC04-5 | W11 | disponível | pendente | — | proposta | Alta | sim | — | — | — |
 | TV-V11-estoicismo | Estoicismo | V11 Equanimidade | — | 3º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |
 | TV-V11-dalai-lama | Dalai Lama (Tenzin Gyatso) | V11 Equanimidade | — | referência | DOC04-6 | — | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V12-aristoteles | Aristóteles | V12 Coragem | P1 | 1º | DOC03-4, DOC04-5, DOC04-6 | W01 | disponível | específica | — | proposta | Baixa | não | — | — | — |
-| TV-V12-platao | Platão | V12 Coragem | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V12-aristoteles | Aristóteles | V12 Coragem | P1 | 1º | DOC03-4, DOC04-5, DOC04-6 | W01 | disponível | específica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V12-platao | Platão | V12 Coragem | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W02, W03 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V12-marco-aurelio | Marco Aurélio | V12 Coragem | — | 3º | DOC03-4, DOC04-5 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V12-musashi | Miyamoto Musashi | V12 Coragem | — | referência | DOC03-4 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V13-tomas-de-aquino | Tomás de Aquino | V13 Fortaleza | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W07, W08 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V13-aristoteles | Aristóteles | V13 Fortaleza | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V13-aristoteles | Aristóteles | V13 Fortaleza | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V13-seneca | Sêneca | V13 Fortaleza | — | 3º | DOC04-5, DOC04-6 | W05 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V13-marco-aurelio | Marco Aurélio | V13 Fortaleza | — | referência | DOC04-6 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V13-estoicismo | Estoicismo | V13 Fortaleza | — | referência | DOC03-4 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |
-| TV-V14-aristoteles | Aristóteles | V14 Perseverança | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V14-aristoteles | Aristóteles | V14 Perseverança | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V14-seneca | Sêneca | V14 Perseverança | — | 2º | DOC03-4, DOC04-5 | W05 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V14-musashi | Miyamoto Musashi | V14 Perseverança | — | 3º | DOC04-5 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V14-tradicoes-budistas | Tradições budistas | V14 Perseverança | — | referência | DOC03-4 | W12 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V15-musashi | Miyamoto Musashi | V15 Determinação | — | 1º | DOC03-4, DOC04-5, DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
-| TV-V15-aristoteles | Aristóteles | V15 Determinação | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V15-aristoteles | Aristóteles | V15 Determinação | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F3 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V15-marco-aurelio | Marco Aurélio | V15 Determinação | — | 3º | DOC03-4, DOC04-5 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V16-viktor-frankl | Viktor Frankl | V16 Resiliência | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W18 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V16-estoicismo | Estoicismo | V16 Resiliência | — | 2º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |
 | TV-V16-nassim-taleb | Nassim Taleb | V16 Resiliência | — | 3º | DOC04-5, DOC04-6 | W21 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V16-donella-meadows | Donella Meadows | V16 Resiliência | — | referência | DOC03-4 | W20 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V17-confucio | Confúcio | V17 Constância | — | 1º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V17-aristoteles | Aristóteles | V17 Constância | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V17-aristoteles | Aristóteles | V17 Constância | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V17-musashi | Miyamoto Musashi | V17 Constância | — | 3º | DOC04-5 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V17-tradicoes-budistas | Tradições budistas | V17 Constância | — | referência | DOC03-4 | W12 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V18-platao | Platão | V18 Justiça | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V18-aristoteles | Aristóteles | V18 Justiça | P1 | 2º | DOC03-4, DOC04-5, DOC04-6 | W01 | disponível | específica | — | proposta | Baixa | não | — | — | — |
+| TV-V18-platao | Platão | V18 Justiça | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W02, W03 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V18-aristoteles | Aristóteles | V18 Justiça | P1 | 2º | DOC03-4, DOC04-5, DOC04-6 | W01 | disponível | específica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V18-tomas-de-aquino | Tomás de Aquino | V18 Justiça | — | 3º | DOC03-4, DOC04-5, DOC04-6 | W07, W08 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V18-confucio | Confúcio | V18 Justiça | — | referência | DOC03-4 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V18-marco-aurelio | Marco Aurélio | V18 Justiça | — | referência | DOC04-6 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V18-john-rawls | John Rawls | V18 Justiça | — | referência | DOC04-6 | W16 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V19-socrates | Sócrates | V19 Honestidade | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V19-aristoteles | Aristóteles | V19 Honestidade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V19-socrates | Sócrates | V19 Honestidade | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | F2 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V19-aristoteles | Aristóteles | V19 Honestidade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V19-kant | Immanuel Kant | V19 Honestidade | — | 3º | DOC03-4, DOC04-5, DOC04-6 | W13 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V19-confucio | Confúcio | V19 Honestidade | — | referência | DOC03-4 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V20-aristoteles | Aristóteles | V20 Integridade | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V20-aristoteles | Aristóteles | V20 Integridade | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V20-kant | Immanuel Kant | V20 Integridade | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W13 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V20-confucio | Confúcio | V20 Integridade | — | 3º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V20-socrates | Sócrates | V20 Integridade | — | referência | DOC03-4 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
+| TV-V20-socrates | Sócrates | V20 Integridade | — | referência | DOC03-4 | — | identificada; metadados a conferir | genérica | F2 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V21-kant | Immanuel Kant | V21 Responsabilidade | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W13 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V21-aristoteles | Aristóteles | V21 Responsabilidade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V21-aristoteles | Aristóteles | V21 Responsabilidade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V21-viktor-frankl | Viktor Frankl | V21 Responsabilidade | — | 3º | DOC03-4, DOC04-5, DOC04-6 | W18 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V21-erich-fromm | Erich Fromm | V21 Responsabilidade | — | referência | DOC04-6 | W17 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V21-donella-meadows | Donella Meadows | V21 Responsabilidade | — | referência | DOC04-6 | W20 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V22-aristoteles | Aristóteles | V22 Equidade | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V22-aristoteles | Aristóteles | V22 Equidade | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V22-john-rawls | John Rawls | V22 Equidade | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W16 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V22-tomas-de-aquino | Tomás de Aquino | V22 Equidade | — | 3º | DOC03-4, DOC04-5 | W07, W08 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V23-confucio | Confúcio | V23 Fidelidade | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V23-aristoteles | Aristóteles | V23 Fidelidade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V23-aristoteles | Aristóteles | V23 Fidelidade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F3 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V23-cicero | Cícero | V23 Fidelidade | — | 3º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | não | — | — | — |
-| TV-V24-aristoteles | Aristóteles | V24 Generosidade | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V24-aristoteles | Aristóteles | V24 Generosidade | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V24-confucio | Confúcio | V24 Generosidade | — | 2º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V24-tradicoes-budistas | Tradições budistas | V24 Generosidade | — | 3º | DOC03-4, DOC04-5 | W12 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V25-edith-stein | Edith Stein | V25 Empatia | — | 1º | DOC03-4, DOC04-5, DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
@@ -265,7 +265,7 @@ Colunas: P1–P4 = `relationType` do Documento 04; Doc. 04 = posição do autor 
 | TV-V26-simone-weil | Simone Weil | V26 Compaixão | — | 3º | DOC04-5, DOC04-6 | — | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V26-confucio | Confúcio | V26 Compaixão | — | referência | DOC03-4 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V27-confucio | Confúcio | V27 Benevolência | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V27-aristoteles | Aristóteles | V27 Benevolência | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V27-aristoteles | Aristóteles | V27 Benevolência | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V27-tradicoes-budistas | Tradições budistas | V27 Benevolência | — | 3º | DOC03-4, DOC04-5 | W12 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V27-dalai-lama | Dalai Lama (Tenzin Gyatso) | V27 Benevolência | — | referência | DOC04-6 | — | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V28-seneca | Sêneca | V28 Gratidão | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W05 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
@@ -285,48 +285,48 @@ Colunas: P1–P4 = `relationType` do Documento 04; Doc. 04 = posição do autor 
 | TV-V32-kant | Immanuel Kant | V32 Respeito | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W13 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V32-cicero | Cícero | V32 Respeito | — | 3º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | não | — | — | — |
 | TV-V32-john-locke | John Locke | V32 Respeito | — | referência | DOC04-6 | W14 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V33-socrates | Sócrates | V33 Humildade intelectual | — | 1º | DOC03-4, DOC04-5, DOC04-6 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
+| TV-V33-socrates | Sócrates | V33 Humildade intelectual | — | 1º | DOC03-4, DOC04-5, DOC04-6 | — | identificada; metadados a conferir | genérica | F1 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V33-confucio | Confúcio | V33 Humildade intelectual | — | 2º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V33-bertrand-russell | Bertrand Russell | V33 Humildade intelectual | — | 3º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | não | — | — | — |
 | TV-V33-richard-feynman | Richard Feynman | V33 Humildade intelectual | — | referência | DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
-| TV-V34-socrates | Sócrates | V34 Curiosidade | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V34-aristoteles | Aristóteles | V34 Curiosidade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V34-socrates | Sócrates | V34 Curiosidade | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | F2 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V34-aristoteles | Aristóteles | V34 Curiosidade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F3 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V34-leonardo-da-vinci | Leonardo da Vinci | V34 Curiosidade | — | 3º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | não | — | — | — |
 | TV-V34-richard-feynman | Richard Feynman | V34 Curiosidade | — | referência | DOC03-4, DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V35-confucio | Confúcio | V35 Sinceridade | — | 1º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V35-aristoteles | Aristóteles | V35 Sinceridade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V35-aristoteles | Aristóteles | V35 Sinceridade | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V35-kant | Immanuel Kant | V35 Sinceridade | — | 3º | DOC03-4, DOC04-5 | W13 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V36-socrates | Sócrates | V36 Amor à verdade | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
-| TV-V36-platao | Platão | V36 Amor à verdade | — | 2º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V36-socrates | Sócrates | V36 Amor à verdade | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | F1 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V36-platao | Platão | V36 Amor à verdade | — | 2º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V36-karl-popper | Karl Popper | V36 Amor à verdade | — | 3º | DOC03-4, DOC04-5 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
-| TV-V36-aristoteles | Aristóteles | V36 Amor à verdade | — | referência | DOC03-4 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V36-aristoteles | Aristóteles | V36 Amor à verdade | — | referência | DOC03-4 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V36-richard-feynman | Richard Feynman | V36 Amor à verdade | — | referência | DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V37-francis-bacon | Francis Bacon | V37 Objetividade | — | 1º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | não | — | — | — |
 | TV-V37-karl-popper | Karl Popper | V37 Objetividade | — | 2º | DOC03-4, DOC04-5, DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V37-daniel-kahneman | Daniel Kahneman | V37 Objetividade | — | 3º | DOC03-4, DOC04-5, DOC04-6 | W19 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V38-aristoteles | Aristóteles | V38 Disciplina | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V38-aristoteles | Aristóteles | V38 Disciplina | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V38-musashi | Miyamoto Musashi | V38 Disciplina | — | 2º | DOC03-4, DOC04-5, DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V38-confucio | Confúcio | V38 Disciplina | — | 3º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V38-benjamin-franklin | Benjamin Franklin | V38 Disciplina | — | referência | DOC04-6 | — | identificada; metadados a conferir | genérica | — | proposta | Média | não | — | — | — |
-| TV-V39-aristoteles | Aristóteles | V39 Diligência | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V39-aristoteles | Aristóteles | V39 Diligência | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F3 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V39-tomas-de-aquino | Tomás de Aquino | V39 Diligência | — | 2º | DOC03-4, DOC04-5 | W07, W08 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V39-benjamin-franklin | Benjamin Franklin | V39 Diligência | — | 3º | DOC03-4, DOC04-5, DOC04-6 | — | identificada; metadados a conferir | genérica | — | proposta | Média | não | — | — | — |
 | TV-V39-peter-drucker | Peter Drucker | V39 Diligência | — | referência | DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V40-confucio | Confúcio | V40 Compromisso | — | 1º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V40-kant | Immanuel Kant | V40 Compromisso | — | 2º | DOC03-4, DOC04-5 | W13 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V40-aristoteles | Aristóteles | V40 Compromisso | — | 3º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V40-aristoteles | Aristóteles | V40 Compromisso | — | 3º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F3 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V40-peter-drucker | Peter Drucker | V40 Compromisso | — | referência | DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
-| TV-V41-aristoteles | Aristóteles | V41 Iniciativa | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V41-aristoteles | Aristóteles | V41 Iniciativa | — | 1º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F3 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V41-benjamin-franklin | Benjamin Franklin | V41 Iniciativa | — | 2º | DOC03-4, DOC04-5, DOC04-6 | — | identificada; metadados a conferir | genérica | — | proposta | Média | não | — | — | — |
 | TV-V41-peter-drucker | Peter Drucker | V41 Iniciativa | — | 3º | DOC03-4, DOC04-5, DOC04-6 | — | disponível | genérica | — | proposta | Média | não | — | — | — |
 | TV-V42-kant | Immanuel Kant | V42 Autonomia | — | 1º | DOC03-4, DOC04-5 | W13 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V42-epicteto | Epicteto | V42 Autonomia | — | 2º | DOC03-4, DOC04-5, DOC04-6 | W04 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V42-aristoteles | Aristóteles | V42 Autonomia | — | 3º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V42-aristoteles | Aristóteles | V42 Autonomia | — | 3º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V42-john-stuart-mill | John Stuart Mill | V42 Autonomia | — | referência | DOC04-6 | W15 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V43-confucio | Confúcio | V43 Serviço | — | 1º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V43-simone-weil | Simone Weil | V43 Serviço | — | 2º | DOC03-4, DOC04-5, DOC04-6 | — | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V43-tradicoes-humanistas | Tradições humanistas | V43 Serviço | — | 3º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |
-| TV-V44-socrates | Sócrates | V44 Humildade | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | — | proposta | Alta | sim | — | — | — |
+| TV-V44-socrates | Sócrates | V44 Humildade | — | 1º | DOC03-4, DOC04-5 | — | identificada; metadados a conferir | genérica | F2 | proposta | Alta | sim | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V44-confucio | Confúcio | V44 Humildade | — | 2º | DOC03-4, DOC04-5 | W09 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V44-marco-aurelio | Marco Aurélio | V44 Humildade | — | 3º | DOC03-4, DOC04-5, DOC04-6 | W06 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V44-lao-tse | Lao-Tsé | V44 Humildade | — | referência | DOC04-6 | W10 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
@@ -338,11 +338,11 @@ Colunas: P1–P4 = `relationType` do Documento 04; Doc. 04 = posição do autor 
 | TV-V46-tomas-de-aquino | Tomás de Aquino | V46 Fé | — | 1º | DOC03-4, DOC04-5, DOC04-6 | W07, W08 | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V46-kierkegaard | Søren Kierkegaard | V46 Fé | — | 2º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |
 | TV-V46-tradicoes-religiosas | Tradições religiosas | V46 Fé | — | 3º | DOC03-4, DOC04-5 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |
-| TV-V47-platao | Platão | V47 Amor | — | 1º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V47-aristoteles | Aristóteles | V47 Amor | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V47-platao | Platão | V47 Amor | — | 1º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | F3 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V47-aristoteles | Aristóteles | V47 Amor | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F2 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V47-erich-fromm | Erich Fromm | V47 Amor | — | 3º | DOC03-4, DOC04-5, DOC04-6 | W17 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
 | TV-V47-tradicoes-cristas | Tradições cristãs | V47 Amor | — | referência | DOC03-4 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |
-| TV-V48-platao | Platão | V48 Contemplação | — | 1º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
-| TV-V48-aristoteles | Aristóteles | V48 Contemplação | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | — | proposta | Baixa | não | — | — | — |
+| TV-V48-platao | Platão | V48 Contemplação | — | 1º | DOC03-4, DOC04-5 | W02, W03 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
+| TV-V48-aristoteles | Aristóteles | V48 Contemplação | — | 2º | DOC03-4, DOC04-5 | W01 | disponível | genérica | F1 | proposta | Baixa | não | — | Responsável pelo produto (revisão editorial) | 2026-12-07 |
 | TV-V48-simone-weil | Simone Weil | V48 Contemplação | — | 3º | DOC03-4, DOC04-5 | — | disponível | genérica | — | proposta | Alta | sim | — | — | — |
 | TV-V48-tradicoes-contemplativas | Tradições contemplativas | V48 Contemplação | — | referência | DOC03-4 | — | nenhuma | pendente | — | proposta | Alta | sim | — | — | — |

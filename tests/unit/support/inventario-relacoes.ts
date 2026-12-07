@@ -24,6 +24,9 @@ export interface LinhaInventario {
   fonteDoAutor: string;
   justificativa: TipoJustificativa;
   nivelF: string;
+  conceito: string;
+  revisor: string;
+  dataRevisao: string;
   status: string;
   prioridade: PrioridadeRevisao;
   motivos: string[];
@@ -63,7 +66,9 @@ export function linhasDoInventario(): LinhaInventario[] {
     const prioridade: PrioridadeRevisao =
       especialista || justificativa === 'pendente' ? 'alta' : justificativa === 'campo-do-autor' && !r.workIds.length ? 'media' : 'baixa';
     const fonteAutor = qualidadeDaFonte(t);
-    const niveis = evidenciasDaRelacao(r.id).map((e) => e.nivel).filter(Boolean);
+    const doRegistro = evidenciasDaRelacao(r.id);
+    const niveis = doRegistro.map((e) => e.nivel).filter(Boolean);
+    const campo = (f: (e: (typeof doRegistro)[number]) => string | undefined) => [...new Set(doRegistro.map(f).filter(Boolean))].join('; ') || '—';
     return {
       id: r.id,
       autor: t.name,
@@ -78,6 +83,9 @@ export function linhasDoInventario(): LinhaInventario[] {
       fonteDoAutor: fonteAutor === 1 ? 'disponível' : fonteAutor === 0.5 ? 'identificada; metadados a conferir' : 'nenhuma',
       justificativa,
       nivelF: niveis.length ? niveis.join(', ') : '—',
+      conceito: campo((e) => e.conceito),
+      revisor: campo((e) => e.revisor),
+      dataRevisao: campo((e) => e.dataRevisao),
       status: r.status,
       prioridade,
       motivos,
@@ -102,11 +110,11 @@ export function relatorioInventario(): string {
   L.push('');
   L.push('| Campo | Valor |');
   L.push('|---|---|');
-  L.push('| Decisão | DEC-CUR-08 (ver ADR-CUR-04) |');
+  L.push('| Decisão | DEC-CUR-08 e DEC-CUR-15 (ver ADR-CUR-04) |');
   L.push(`| Relações | ${linhas.length} |`);
   L.push(`| Status | ${[...conta((l) => l.status)].map(([s, n]) => `${n} ${s}`).join('; ')} |`);
   L.push(`| Evidências F1–F4 preenchidas | ${linhas.filter((l) => l.nivelF !== '—').length} |`);
-  L.push('| Revisor e data | Nenhuma relação revisada individualmente ainda |');
+  L.push(`| Revisor e data | ${linhas.filter((l) => l.revisor !== '—').length} relações com revisão editorial registrada (em revisão, não validadas); ${linhas.filter((l) => l.revisor === '—').length} ainda não revisadas |`);
   L.push('');
   L.push('## Como ler');
   L.push('');
@@ -175,7 +183,7 @@ export function relatorioInventario(): string {
   const J: Record<TipoJustificativa, string> = { 'especifica-doc04': 'específica', 'campo-do-autor': 'genérica', pendente: 'pendente' };
   for (const l of linhas)
     L.push(
-      `| ${l.id} | ${l.autor} | ${l.virtude} | ${l.relationType} | ${l.prioridadeDoc04} | ${l.fontes} | ${l.obrasNaRelacao} | ${l.fonteDoAutor} | ${J[l.justificativa]} | ${l.nivelF} | ${l.status} | ${PRIORIDADE[l.prioridade]} | ${l.especialista ? 'sim' : 'não'} | — | — | — |`,
+      `| ${l.id} | ${l.autor} | ${l.virtude} | ${l.relationType} | ${l.prioridadeDoc04} | ${l.fontes} | ${l.obrasNaRelacao} | ${l.fonteDoAutor} | ${J[l.justificativa]} | ${l.nivelF} | ${l.status} | ${PRIORIDADE[l.prioridade]} | ${l.especialista ? 'sim' : 'não'} | ${l.conceito} | ${l.revisor} | ${l.dataRevisao} |`,
     );
   L.push('');
   return L.join('\n');

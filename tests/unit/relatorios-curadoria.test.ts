@@ -42,11 +42,13 @@ describe('relatórios da curadoria (Fase 2)', () => {
     await conferir(ARQUIVOS.ab21, a);
   });
 
-  it('inventário das 189 relações: nenhuma validada por inferência, nenhum F1–F4, igual ao arquivo versionado', async () => {
+  it('inventário das 189 relações: nenhuma validada por inferência, F1–F3 só no lote revisado, igual ao arquivo versionado', async () => {
     const linhas = linhasDoInventario();
     expect(linhas).toHaveLength(189);
     expect(linhas.every((l) => l.status === 'proposta')).toBe(true);
-    expect(linhas.every((l) => l.nivelF === '—')).toBe(true);
+    const avaliadas = linhas.filter((l) => l.nivelF !== '—');
+    expect(avaliadas).toHaveLength(49);
+    expect([...new Set(avaliadas.map((l) => l.autorId))].sort()).toEqual(['aristoteles', 'platao', 'socrates']);
     await conferir(ARQUIVOS.inventario, relatorioInventario());
   });
 });

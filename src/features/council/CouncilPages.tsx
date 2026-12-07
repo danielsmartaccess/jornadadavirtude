@@ -806,6 +806,7 @@ export function ThinkerPage() {
   const classificacao = getClassificacao(thinker.id);
   const recortes = tradicoes.filter((t) => t.registrosNoCatalogo.includes(thinker.id));
   const avaliadas = related.filter(({ relation }) => evidenciasDaRelacao(relation.id).length > 0).length;
+  const validadas = related.filter(({ relation }) => evidenciasDaRelacao(relation.id).some((e) => e.status === 'validada')).length;
   const corpusDeApoio = thinker.council && papelDoRegistro(thinker) === 'contextual_corpus';
   const contextualiza = apoiadosPor(thinker.id);
   const apoiosDaPessoa = apoiosDe(thinker.id);
@@ -975,8 +976,15 @@ export function ThinkerPage() {
         <p className="hint mt-3">
           {avaliadas === 0
             ? `A fundamentação de cada relação (níveis F1 a F4 do Documento 14) ainda não foi avaliada pela curadoria. As obras e referências acima valem para ${termos.valemPara} como um todo, não para cada virtude: referência cadastrada não é relação validada.`
-            : `${avaliadas} de ${related.length} relações têm evidência registrada pela curadoria.`}
+            : `${avaliadas} de ${related.length} relações têm evidência registrada pela curadoria${validadas === 0 ? ', em revisão: nenhuma foi validada por especialista.' : `; ${validadas} validadas.`}`}
         </p>
+        {avaliadas > 0 && (
+          <p className="hint mt-2">
+            <span className="block">F1: fundamentação textual direta.</span>
+            <span className="block">F2: fundamentação conceitual.</span>
+            <span className="block">F3: interpretação curatorial.</span>
+          </p>
+        )}
       </Section>
 
       {cases.length > 0 && (

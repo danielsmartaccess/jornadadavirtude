@@ -61,7 +61,7 @@ describe('invariantes da Fase 2', () => {
     expect(councilCases).toHaveLength(6);
     expect(candidatos).toHaveLength(28);
     expect(tradicoes).toHaveLength(14);
-    expect(evidencias).toHaveLength(0);
+    expect(evidencias).toHaveLength(49); // lote 1 (DEC-CUR-15); as outras 140 relações seguem sem avaliação
     expect(thinkerVirtues.every((r) => r.status === 'proposta')).toBe(true);
   });
 
@@ -273,7 +273,7 @@ describe('DEC-CUR-05 e DEC-CUR-07: seleção v2', () => {
     expect(deliberarSelecao({ ...ctx, evidencias: [f4] }, entrada(['V01']), 5, POLITICA_V2).selecionados).toEqual([]);
   });
 
-  it('ausência de F1–F4 não é F4: as 189 relações sem evidência continuam utilizáveis', () => {
+  it('ausência de F1–F4 não é F4: as 189 relações continuam utilizáveis, com ou sem evidência', () => {
     expect(thinkerVirtues.every((r) => relacaoUtilizavel(r))).toBe(true);
   });
 });
