@@ -170,8 +170,13 @@ describe('evidências por relação (Documento 14, seção 9)', () => {
     tipoRelacao: 'conceitual', nivel: null, status: 'proposta',
   };
 
-  it('o arquivo de evidências começa vazio: nenhuma fonte foi conferida nem classificada por inferência', () => {
-    expect(evidencias).toEqual([]);
+  it('toda evidência registrada é consistente, tem revisor e data, e nenhuma está validada nem é F4', () => {
+    for (const e of evidencias) {
+      expect(problemasDaEvidencia(e), e.id).toEqual([]);
+      expect(e.status, e.id).toBe('em_revisao');
+      expect(['F1', 'F2', 'F3'], e.id).toContain(e.nivel);
+      expect(e.revisor && e.dataRevisao, e.id).toBeTruthy();
+    }
   });
 
   it('F1 e F2 exigem obra específica; F1 exige localização conferida e revisor', () => {
