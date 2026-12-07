@@ -331,7 +331,7 @@ export function JourneyDetailPage() {
               <ol className="grid gap-3">
                 {linhas.map(({ ordem, registros }) => (
                   <li key={ordem} className="flex items-center gap-4">
-                    <AneisDimensao order={ordem} size={36} />
+                    <AneisDimensao order={ordem} size={72} />
                     <span className="flex-1">{dimensions.find((d) => d.order === ordem)?.name}</span>
                     <span className="meta">{registros} {registros === 1 ? 'registro' : 'registros'}</span>
                   </li>

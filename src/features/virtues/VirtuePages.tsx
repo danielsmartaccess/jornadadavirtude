@@ -145,7 +145,7 @@ export function VirtuesPage() {
                     <div className="flex items-start gap-3">
                       <EmblemaVirtude virtueId={v.id} cor={corDaFamilia(v.familyId)} size={48} />
                       <h3 className="min-w-0 flex-1 uppercase tracking-wide">{v.name}</h3>
-                      <AssinaturaVirtude cor={corDaFamilia(v.familyId)} relacoes={relacoesDeAnel(v.id)} size={40} />
+                      <AssinaturaVirtude cor={corDaFamilia(v.familyId)} relacoes={relacoesDeAnel(v.id)} size={80} />
                     </div>
                     <p>{v.definition}</p>
                     <p className="meta mt-2">Conhecer esta virtude →</p>
@@ -172,7 +172,7 @@ export function VirtuePage() {
         <div className="mt-4 flex flex-wrap items-end gap-5">
           <EmblemaVirtude virtueId={virtue.id} cor={corDaFamilia(virtue.familyId)} size={104} />
           <SimboloFamilia familyId={virtue.familyId} size={48} />
-          <AssinaturaVirtude cor={corDaFamilia(virtue.familyId)} relacoes={relacoesDeAnel(virtue.id)} size={64} animado />
+          <AssinaturaVirtude cor={corDaFamilia(virtue.familyId)} relacoes={relacoesDeAnel(virtue.id)} size={128} animado />
           <p className="meta max-w-legenda">Os anéis são as sete dimensões. A espessura mostra o tipo de relação: primária, secundária, contextual ou sem relação registrada.</p>
         </div>
         <div className="mt-5 flex flex-wrap gap-3">
@@ -303,8 +303,8 @@ export function DimensionsPage() {
             {dimensions
               .filter((d) => d.group === group.id)
               .map((d) => (
-                <Link key={d.id} to={`/dimensoes/${d.id}`} className="card grid grid-cols-[48px_1fr] gap-3">
-                  <AneisDimensao order={d.order} size={44} />
+                <Link key={d.id} to={`/dimensoes/${d.id}`} className="card grid grid-cols-[96px_1fr] gap-3">
+                  <AneisDimensao order={d.order} size={88} />
                   <div>
                     <h3>{d.name}</h3>
                     <p className="meta">Dimensão {d.order} de 7 · {d.traditionalName} · {d.field}</p>
@@ -346,7 +346,7 @@ export function DimensionPage() {
         lede={dimension.guidingQuestion}
       >
         <div className="mt-4 text-accent">
-          <AneisDimensao order={dimension.order} size={88} animado />
+          <AneisDimensao order={dimension.order} size={176} animado />
         </div>
         <p className="meta mt-2">
           Dimensão {dimension.order} de 7 · {dimension.group === 'personalidade' ? 'Personalidade' : 'Individualidade superior'} · nome tradicional associado: {dimension.traditionalName}

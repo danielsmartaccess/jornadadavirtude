@@ -94,7 +94,7 @@ export function HomePage() {
               {virtude && (
                 <span className="flex items-center gap-3">
                   <EmblemaVirtude virtueId={virtude.id} cor={corDaFamilia(virtude.familyId)} size={52} />
-                  <AssinaturaVirtude cor={corDaFamilia(virtude.familyId)} relacoes={relacoesDeAnel(virtude.id)} size={44} />
+                  <AssinaturaVirtude cor={corDaFamilia(virtude.familyId)} relacoes={relacoesDeAnel(virtude.id)} size={88} />
                 </span>
               )}
               <div>

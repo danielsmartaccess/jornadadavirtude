@@ -73,25 +73,30 @@ export function SimboloFamilia({ familyId, size = 36, cor }: { familyId: string;
   );
 }
 
-/** Sete anéis concêntricos; o anel da dimensão vem em destaque (1 externo, 7 central). */
-export function AneisDimensao({ order, size = 56, animado = false }: { order: number; size?: number; animado?: boolean }) {
+const ARQUIVO_ANEL_DIMENSAO: Record<number, string> = {
+  1: '/images/dimensoes/proposta-2x/dim01-eterico-fisico.svg',
+  2: '/images/dimensoes/proposta-2x/dim02-vital.svg',
+  3: '/images/dimensoes/proposta-2x/dim03-emocional-psicologico.svg',
+  4: '/images/dimensoes/proposta-2x/dim04-mental-concreto.svg',
+  5: '/images/dimensoes/proposta-2x/dim05-mente-pura.svg',
+  6: '/images/dimensoes/proposta-2x/dim06-intuicao.svg',
+  7: '/images/dimensoes/proposta-2x/dim07-vontade.svg',
+};
+
+/** Sete anéis concêntricos; a geometria vem dos SVGs originais e o anel da dimensão é destacado. */
+export function AneisDimensao({ order, size = 112, animado = false }: { order: number; size?: number; animado?: boolean }) {
   const destaque = anelDaDimensao(order);
   if (!destaque) return null;
+  const arquivo = ARQUIVO_ANEL_DIMENSAO[destaque];
   return (
     <Base size={size} dado="dimensao">
       {[1, 2, 3, 4, 5, 6, 7].map((k) => {
-        const r = 22 - 3 * (k - 1);
-        const ativo = k === destaque;
         return (
-          <circle
+          <use
             key={k}
-            cx="24"
-            cy="24"
-            r={r}
-            strokeWidth={ativo ? 3 : 1}
+            href={`${arquivo}#anel-${k}`}
             className={animado ? 'anel-animado' : undefined}
-            style={{ ...(ativo ? { color: 'var(--accent)' } : {}), ...(animado ? atraso(k - 1) : {}) }}
-            fill={k === 7 && ativo ? 'currentColor' : 'none'}
+            style={animado ? atraso(k - 1) : undefined}
           />
         );
       })}
@@ -181,7 +186,7 @@ const ESPESSURA_ANEL: Record<EstadoAnel, { width: number; dash?: string; opacity
 };
 
 /** Assinatura da virtude: os sete anéis, cada um com a espessura do tipo de relação (primária, secundária, contextual ou nenhuma). A forma diz o tipo; a cor só acompanha a família. */
-export function AssinaturaVirtude({ cor, relacoes, size = 64, rotulo = 'assinatura', animado = false }: { cor: string; relacoes: { dimensionOrder: number; tipo: TipoRelacaoDimensao }[]; size?: number; rotulo?: string; animado?: boolean }) {
+export function AssinaturaVirtude({ cor, relacoes, size = 128, rotulo = 'assinatura', animado = false }: { cor: string; relacoes: { dimensionOrder: number; tipo: TipoRelacaoDimensao }[]; size?: number; rotulo?: string; animado?: boolean }) {
   const estados = estadosDosAneis(relacoes);
   return (
     <Base size={size} color={cor} dado={rotulo}>
