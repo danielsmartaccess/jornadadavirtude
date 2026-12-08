@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Versão | 1.2 |
+| Versão | 1.3 |
 | Data | 2026-12-07 |
 | Finalidade | Guardar o histórico de cada correção aplicada ao acervo, de modo que o valor anterior possa ser recuperado e o motivo compreendido. |
 | Regra | Nunca apagar linha. Uma correção superada é marcada como substituída, com o ID que a substituiu. |
@@ -112,3 +112,16 @@ Autorizadas pelo responsável pelo produto como **três alterações independent
 ### Minuta de política (sem ID de correção)
 
 `politica-figuras-fundadoras-e-de-culto.md`, versão 1.0, **minuta para deliberação, não vigente**. Os oito princípios do responsável pelo produto, as quatro situações que distingue, a consequência técnica de voz versus corpus medida em `papelDoTipo`, e a aplicação aos seis nomes. Nenhum registro foi criado, alterado ou habilitado sob ela.
+
+## 6. Correções de medição na Fase 5 (2026-12-07)
+
+Encontradas pela medição reproduzível de F5.2, que corrigiu números anotados em medição preliminar do próprio autor. Atingem documentos de trabalho, não o acervo: nenhum dado de `src/data/` foi alterado.
+
+| ID | Onde | Valor anterior | Valor novo | Motivo |
+|---|---|---|---|---|
+| COR-20 | `decisoes-pendentes.md`, PEN-N-11, campo **Questão** | "seis casos medidos" de passagem compartilhada | **18 pares, envolvendo 27 das 49 evidências** — 3 na mesma frase, 7 adjacentes, 8 na mesma região | O parecer da Fase 4 contou só os casos na mesma oração ou no mesmo capítulo citado. A medição por posição em caracteres, com os 49 de 49 trechos localizados, cobre todos os pares da mesma obra até 3 000 caracteres. |
+| COR-21 | `decisoes-pendentes.md`, PEN-N-11, campo **Agravante** | "quatro desses casos", em medição que eu havia anotado como cinco pares | **4 pares** com `priority` 1 nas duas relações, nomeados: `EV-V33/V44-socrates`, `EV-V02/V36-socrates`, `EV-V06/V10-platao`, `EV-V38/V39-aristoteles` | Medição preliminar minha dizia cinco. São quatro. O número do parecer estava certo; o meu, não. |
+| COR-22 | `decisoes-pendentes.md`, PEN-N-11, campo **Questão** | "Apologia 21d sustenta V33 e V44 a 48 caracteres de distância" | a distância medida pelo script é **2**; as duas medidas descrevem a mesma frase | Convenção de recorte do trecho diferente. Registrado em vez de corrigido no texto da ficha, porque o fato descrito — mesma frase — não muda. |
+| COR-23 | anotação preliminar de F5.2, não publicada | `priority: null` em `TV-V20-socrates` tratado como possível defeito de dado | `priority: null` é o valor correto de **45 das 189 relações**: cada uma das 48 virtudes tem exatamente uma relação prioridade 1, uma 2 e uma 3, e o resto é referência não ranqueada, peso 0,55 em `council.ts:234-239` | Verificado: 48 de 48 virtudes com exatamente {1, 2, 3}. Eu havia lido ausência de ranqueamento como dado faltando. Registrado aqui porque a anotação errada chegou a orientar a redação. |
+
+Nenhuma dessas correções mudou um número do acervo. A medição é reproduzível por `fase-5/medir-passagens.mjs`.

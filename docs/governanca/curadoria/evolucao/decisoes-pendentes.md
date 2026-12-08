@@ -173,6 +173,16 @@ As partes **não** resolvidas de DH-T-03 e DH-T-04 seguem abertas: o corpus expl
 
 **Recomendação.** Adotar, porque é regra geral e não ajuste caso a caso. Depende de PEN-N-07.
 
+#### Estado: proposta submetida em 2026-12-07 (F5.2), **não decidida**
+
+O responsável recusou o teto F2 universal antes de uma decisão explícita sobre o significado de F1. `fase-5/politica-passagens-compartilhadas-e-testemunhos.md` §6 propõe resolver a questão **sem teto**: a escala F1–F4 mede o que a obra sustenta, não o que a pessoa histórica possuía. A primeira pergunta tem nível; a segunda é declarada em `limites`, com rótulo epistemológico. Nenhuma das três evidências citadas acima cairia.
+
+Escopo medido: **57 de 189 relações** têm autoria ou transmissão mediada — `socrates` 9, `confucio` 18, `epicteto` 4, `lao-tse` 3 e 23 de corpus ou escola. As quatro categorias exigem declarações diferentes, e **Lao-Tsé não é caso de testemunho**: ali a questão é a historicidade da figura e a atribuição do corpus, não quem registrou a fala.
+
+Constatado: as **9 de 9** evidências de Sócrates já declaram a mediação em `limites`. Confucio, Epicteto e Lao-Tsé não têm **nenhuma** evidência cadastrada, logo a regra é prospectiva para eles.
+
+Continua a depender de PEN-N-07.
+
 ### PEN-N-11 — Uma mesma frase sustentando duas ou três virtudes (P2)
 
 **Questão.** O protocolo §3 proíbe que uma obra fundamente cada virtude do autor. O lote 1 faz isso no nível da frase, em seis casos medidos: EN IV.7 numa única oração sustenta V35 (F1) e V19 (F2), e o mesmo capítulo ainda V40; EN III.3 sustenta V42, V15 e V41; República IV 430e–431b sustenta **dois F1** (V06 e V10); Apologia 21d sustenta V33 e V44 a 48 caracteres de distância; Apologia 38a sustenta V03 e V05 na mesma oração; Apologia 29d sustenta V02 e V36 no mesmo período.
@@ -182,6 +192,18 @@ As partes **não** resolvidas de DH-T-03 e DH-T-04 seguem abertas: o corpus expl
 **Alternativas.** (a) Permitir, exigindo que o limite de cada evidência diga que a passagem é compartilhada. (b) Exigir passagem distinta por virtude, o que obriga a relocalizar. (c) Permitir no mesmo capítulo, proibir na mesma oração.
 
 **Recomendação.** (c), com a declaração de (a) como obrigatória. Precede o lote 2.
+
+#### Estado: proposta submetida em 2026-12-07 (F5.2), **não decidida**
+
+O responsável rejeitou a proibição absoluta e decidiu cinco pontos, porque uma passagem pode sustentar duas virtudes de maneira explícita e independente. `fase-5/politica-passagens-compartilhadas-e-testemunhos.md` §2 e §3 redigem a regra e propõem o critério verificável que faltava.
+
+**A medição desta ficha estava subestimada.** "Seis casos" era o número do parecer. A medição completa, por posição em caracteres, com os 49 de 49 trechos localizados, encontrou **18 pares envolvendo 27 das 49 evidências**: 3 na mesma frase, 7 adjacentes (abaixo de 700 caracteres), 8 na mesma região (700 a 3 000). **5 pares com dois F1.** Script versionado em `fase-5/medir-passagens.mjs`.
+
+Duas correções ao que esta ficha e o parecer registravam: o agravante são **4 pares** com prioridade 1 nas duas relações, não quatro casos entre os seis — `EV-V33/V44-socrates`, `EV-V02/V36-socrates`, `EV-V06/V10-platao` e `EV-V38/V39-aristoteles`. E a distância de "48 caracteres" entre `EV-V33-socrates` e `EV-V44-socrates` vem de medição preliminar com outra convenção de recorte; pelo script a distância é **2**. As duas medidas descrevem a mesma frase.
+
+A proposta aproxima-se da alternativa (c) sem adotá-la literalmente: em vez de "mesmo capítulo sim, mesma oração não", três faixas por distância medida, com a declaração de (a) obrigatória em todas. A proibição recai só sobre **contagem** — a mesma frase vale como uma fonte, não duas —, nunca sobre a existência do par.
+
+Os três limiares (60, 700 e 3 000 caracteres) são convenções escolhidas para separar os casos medidos, e estão declarados como tais.
 
 ### PEN-N-12 — Política editorial sobre fundadores e figuras objeto de culto (P1)
 
