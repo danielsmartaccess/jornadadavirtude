@@ -23,6 +23,7 @@
 | 0.10 | 2026-11-25 | Fase 3B: DEC-CUR-13 registrada (DH-T-03 da auditoria da Fase 3A: revisão de referências bibliográficas e classificação budista). Totais de D-xx inalterados. |
 | 0.11 | 2026-11-25 | Fase 3B: DEC-CUR-14 registrada (DH-T-04 da auditoria da Fase 3A: identidade bibliográfica de W08). Numeração: DEC-CUR-13 e a versão 0.10 pertencem à DH-T-03, integrada antes desta etapa, por isso esta usa DEC-CUR-14 e 0.11. Totais de D-xx inalterados. |
 | 0.12 | 2026-12-07 | Fase 3C (Documento 14, Fase C): DEC-CUR-15 registrada (método da revisão das 189 relações e lote 1). Totais de D-xx inalterados. |
+| 0.13 | 2026-12-08 | DEC-16 registrada: reorganização da navegação principal (Doc. 06 §3, §3.1 e §4.1). Totais de D-xx inalterados. |
 
 ## Regras deste registro
 
@@ -50,6 +51,7 @@
 | DEC-13 | O Documento 13 v2 substitui a v1 como referência do Conselho | Cabeçalho da v2 ("Compatibilizada com o Catálogo de 34 Pensadores"); só a v2 está no repositório (commit `d00d3f2`) | A v1 continua disponível localmente (EV-10) |
 | DEC-14 | O Documento 07 V2.0 substitui o V1.0 | Doc. 07 §18.1 | O V1.0 não foi localizado |
 | DEC-15 | Metodologia documental: preservar os Documentos 04, 07 e 08 existentes e utilizar complementos de conformidade; reconstruir os Documentos 05 e 09, não localizados | Aprovação na revisão do produto em 23/11/2026; resolve D-GOV-01 (seção 3) | Aplicada em `docs/governanca/documentos/` (complementos 04, 07 e 08; reconstruções 05 e 09) |
+| DEC-16 | Reorganização da navegação principal: de seis para cinco áreas, criando "Literatura e Desafios" (Sete Dimensões e Bhagavad Gita) e movendo Diário e Histórico para dentro de Virtudes (rotas `/virtudes/diario` e `/virtudes/historico`, com redirecionamento das antigas `/diario` e `/historico`) | Aprovação do responsável pelo produto em 08/12/2026; Doc. 06 §3, §3.1 e §4.1 (texto revisado); comentário em `src/app/Layout.tsx` | Implementada. Nenhum dado, taxonomia ou documento filosófico foi alterado; só a navegação |
 | DEC-CUR-02 | Tradições são corpora de apoio, não pessoas convocáveis. "Tradições budistas" mantém `council: true` legado, mas não ocupa vaga entre as 2 a 5 vozes; pode dar contexto a uma perspectiva individual | Aprovação do responsável pelo produto em 23/11/2026 (Fase 2); ADR-CUR-02 | Implementada e testada. Resolve parcialmente D-04-02 (destino de Tradições budistas) |
 | DEC-CUR-03 | Dalai Lama: recorte no budismo tibetano, sustentado pela biografia oficial; vínculo com a escola Gelug **a confirmar** (sem fonte específica para o 14º Dalai Lama); não representa todos os budismos | Aprovação de 23/11/2026; ADR-CUR-02; fontes listadas no ADR | Implementada e testada; vínculo Gelug pendente de fonte |
 | DEC-CUR-04 | Referências-base dos nove habilitados sem obra, com metadados só quando conferidos; Sócrates por testemunhos (`source_witness_for`) | Aprovação de 23/11/2026; ADR-CUR-04 | Implementada; Franklin e *The Character of Physical Law* a confirmar. Resolve C-CUR-2 sem exclusões |

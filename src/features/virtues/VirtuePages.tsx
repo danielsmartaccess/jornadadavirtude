@@ -27,6 +27,7 @@ import {
 import type { Exercise } from '../../domain/types';
 import { normalize } from '../../shared/util';
 import { temAcaoVerPerfil } from '../council/acaoPerfil';
+import { VirtudesSubNav } from './VirtudesSubNav';
 
 const RELATION_LABEL = { D1: 'Relação primária', D2: 'Relação secundária', D3: 'Relação contextual' } as const;
 const P_LABEL = { P1: 'Fundamentação direta', P2: 'Contribuição relevante', P3: 'Perspectiva complementar', P4: 'Interpretação contemporânea' } as const;
@@ -64,17 +65,16 @@ export function VirtuesPage() {
     <>
       <PageHeader crumbs={[{ label: 'Virtudes' }]} title="Catálogo de virtudes" lede="48 virtudes em oito famílias. Uma virtude é uma disposição que se desenvolve pelo conhecimento, pela reflexão e pela prática.">
         <div className="mt-4 flex flex-wrap gap-2">
-          <Link to="/dimensoes" className="btn btn-ghost btn-sm">
-            As sete dimensões
+          <Link to="/literatura" className="btn btn-ghost btn-sm">
+            Literatura e Desafios: sete dimensões e Bhagavad Gita
           </Link>
           <Link to="/conselho/pensadores" className="btn btn-ghost btn-sm">
             Pensadores e referências
           </Link>
-          <Link to="/gita" className="btn btn-ghost btn-sm">
-            Leitura da Bhagavad Gita
-          </Link>
         </div>
       </PageHeader>
+
+      <VirtudesSubNav />
 
       <div role="group" aria-label="Atalhos do filtro" className="mb-4 flex flex-wrap gap-2">
         {families.map((f) => (
@@ -289,7 +289,7 @@ export function DimensionsPage() {
   return (
     <>
       <PageHeader
-        crumbs={[{ label: 'Virtudes', to: '/virtudes' }, { label: 'Dimensões' }]}
+        crumbs={[{ label: 'Literatura e Desafios', to: '/literatura' }, { label: 'Dimensões' }]}
         title="As sete dimensões do ser humano"
         lede="Um mapa filosófico para compreender o desenvolvimento humano de maneira integral."
       />
@@ -341,7 +341,7 @@ export function DimensionPage() {
   return (
     <>
       <PageHeader
-        crumbs={[{ label: 'Virtudes', to: '/virtudes' }, { label: 'Dimensões', to: '/dimensoes' }, { label: dimension.shortName }]}
+        crumbs={[{ label: 'Literatura e Desafios', to: '/literatura' }, { label: 'Dimensões', to: '/dimensoes' }, { label: dimension.shortName }]}
         title={dimension.name}
         lede={dimension.guidingQuestion}
       >

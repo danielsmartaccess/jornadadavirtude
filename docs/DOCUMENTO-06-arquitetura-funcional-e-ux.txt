@@ -144,16 +144,15 @@ Botões, formulários, cartões, mensagens, menus e indicadores deverão possuir
 
 A arquitetura da informação organiza os conteúdos e funcionalidades da plataforma.
 
-A proposta é separar a experiência em seis áreas principais.
+A proposta é separar a experiência em cinco áreas principais.
 
 | Área | Finalidade |
 |---|---|
 | 01. Início | Apresentar a plataforma e o estado atual do usuário. |
 | 02. Minha Jornada | Organizar o ciclo de desenvolvimento em andamento. |
-| 03. Virtudes | Explorar conhecimentos e conceitos filosóficos. |
-| 04. Conselho de Sabedoria | Consultar diferentes perspectivas sobre questões relevantes. |
-| 05. Meu Diário | Consultar experiências e reflexões registradas. |
-| 06. Histórico | Consultar jornadas anteriores e aprendizados acumulados. |
+| 03. Virtudes | Explorar, registrar e revisar a prática das virtudes: catálogo, diário e histórico de jornadas. |
+| 04. Literatura e Desafios | Estudar, ler e refletir sobre os conhecimentos que alimentam a jornada. |
+| 05. Conselho de Sabedoria | Consultar diferentes perspectivas sobre questões relevantes. |
 
 ## 3.1. Mapa de navegação
 
@@ -173,27 +172,30 @@ INÍCIO
 │   ├── Famílias
 │   ├── Catálogo
 │   ├── Detalhes da virtude
-│   ├── Dimensões relacionadas
-│   └── Referências filosóficas
+│   ├── Referências filosóficas
+│   ├── Meu Diário
+│   │   ├── Novo registro
+│   │   ├── Histórico cronológico
+│   │   ├── Filtros
+│   │   └── Detalhes do registro
+│   └── Histórico de jornadas
+│       ├── Jornadas anteriores
+│       ├── Sínteses
+│       ├── Virtudes investigadas
+│       └── Aprendizados
 │
-├── CONSELHO DE SABEDORIA
-│   ├── Nova reflexão
-│   ├── Questão apresentada
-│   ├── Perspectivas selecionadas
-│   ├── Convergências e divergências
-│   └── Síntese
+├── LITERATURA E DESAFIOS
+│   ├── As sete dimensões do ser humano
+│   └── Bhagavad Gita
+│       ├── Capítulos
+│       └── Ensinamentos
 │
-├── MEU DIÁRIO
-│   ├── Novo registro
-│   ├── Histórico cronológico
-│   ├── Filtros
-│   └── Detalhes do registro
-│
-└── HISTÓRICO
-    ├── Jornadas anteriores
-    ├── Sínteses
-    ├── Virtudes investigadas
-    └── Aprendizados
+└── CONSELHO DE SABEDORIA
+    ├── Nova reflexão
+    ├── Questão apresentada
+    ├── Perspectivas selecionadas
+    ├── Convergências e divergências
+    └── Síntese
 ```
 
 A estrutura deverá ser implementada de forma responsiva.
@@ -206,11 +208,11 @@ Em dispositivos móveis, a navegação poderá utilizar menu compacto ou barra i
 
 ## 4.1. Navegação principal
 
-A navegação principal deverá permitir acesso rápido às seis áreas.
+A navegação principal deverá permitir acesso rápido às cinco áreas.
 
 Recomendação:
 
-**Início | Minha Jornada | Virtudes | Conselho | Diário | Histórico**
+**Início | Minha Jornada | Virtudes | Literatura e Desafios | Conselho**
 
 No MVP, não é necessário implementar todas as áreas como páginas independentes.
 

@@ -1,10 +1,11 @@
-/* Tela 08 — Meu Diário (Documento 06, seção 12; RF-059 a RF-074; US-004). */
+/* Tela 08 — Meu Diário, dentro de Virtudes desde a reorganização de 2026-12-08 (Documento 06, seção 12 e DEC-16; RF-059 a RF-074; US-004). */
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useRun, useToast, useUserData } from '../../app/hooks';
 import { activeJourney, deleteEntry, journeyById, saveEntry, stampEntry } from '../../application/useCases';
 import { Chips, ConfirmButton, EmptyState, PageHeader, Section, Tag, TextArea, TextInput } from '../../components/ui';
 import { SimboloFamilia } from '../../components/simbolos';
+import { VirtudesSubNav } from '../virtues/VirtudesSubNav';
 import { dimensions, getExercise, getVirtue, relacoesDeAnel } from '../../domain/catalog';
 import { ACTIONS, ENTRY_TYPES, entryTypeLabel, FEELINGS, SITUATIONS, sortByDateDesc } from '../../domain/journey';
 import { buildDiaryExport } from '../../domain/report';
@@ -134,7 +135,7 @@ export function DiaryPage() {
 
   return (
     <>
-      <PageHeader crumbs={[{ label: 'Diário', to: '/diario' }, ...(creating ? [{ label: 'Novo registro' }] : [])]} title="Meu Diário" lede="Práticas, dificuldades, reflexões e descobertas. Tudo é opcional, exceto a situação.">
+      <PageHeader crumbs={[{ label: 'Virtudes', to: '/virtudes' }, { label: 'Diário', to: '/virtudes/diario' }, ...(creating ? [{ label: 'Novo registro' }] : [])]} title="Meu Diário" lede="Práticas, dificuldades, reflexões e descobertas. Tudo é opcional, exceto a situação.">
         {!creating && (
           <div className="mt-4 flex flex-wrap gap-3">
             <button type="button" className="btn" onClick={() => setParams({ ...(journeyFilter ? { jornada: journeyFilter } : {}), novo: '1' })}>
@@ -149,12 +150,14 @@ export function DiaryPage() {
         )}
       </PageHeader>
 
+      <VirtudesSubNav />
+
       {creating && <EntryForm key={`novo-${exerciseId}`} initial={blankEntry(exerciseId)} isNew onDone={closeForm} />}
 
       <Section title="Linha do tempo" aside={<span className="meta" role="status">{filtered.length} de {data.entries.length} registros</span>}>
         {filteredJourney && (
           <p className="mb-3">
-            <Tag accent>Jornada</Tag> {filteredJourney.title} · <Link to="/diario">ver todos os registros</Link>
+            <Tag accent>Jornada</Tag> {filteredJourney.title} · <Link to="/virtudes/diario">ver todos os registros</Link>
           </p>
         )}
         {data.entries.length > 0 && (
@@ -231,7 +234,7 @@ export function DiaryPage() {
                 <p className="meta mt-1 flex flex-wrap gap-x-3">
                   {e.exerciseId && <span>Exercício: {getExercise(e.exerciseId)?.title}</span>}
                   {e.sessionId && <Link to={`/conselho/sessoes/${e.sessionId}`}>Sessão do Conselho</Link>}
-                  {e.journeyId && journeyById(data, e.journeyId) && <Link to={`/historico/${e.journeyId}`}>{journeyById(data, e.journeyId)!.title}</Link>}
+                  {e.journeyId && journeyById(data, e.journeyId) && <Link to={`/virtudes/historico/${e.journeyId}`}>{journeyById(data, e.journeyId)!.title}</Link>}
                 </p>
                 <div className="mt-2 flex flex-wrap gap-2">
                   <button type="button" className="btn btn-ghost btn-sm" onClick={() => setEditing(e.id)}>
