@@ -4,14 +4,16 @@
 |---|---|
 | Fase | 5.2 |
 | Data | 2026-12-07 |
-| Status | **PROPOSTA DE REDAÇÃO** — a regra de cinco pontos (§2) é decisão já tomada pelo responsável; as faixas operacionais (§3) e a regra de testemunho (§6) são propostas em deliberação |
+| Status | **APROVADA** pelo responsável pelo produto em 2026-12-07, integralmente. §3 e §6 entraram em vigor no `protocolo-curadoria.md` v1.2, como §4.1 e §4.2 (COR-24 e COR-25) |
 | Decisão que executa | Parecer consolidado da Fase 4: rejeição da regra absoluta sobre passagens compartilhadas, em favor de cinco pontos; recusa de teto F2 universal para testemunho único antes de decisão sobre F1 |
 | Base de medição | 49 evidências do lote 1, 189 relações, 42 registros de classificação |
-| Não altera | nenhum dado do acervo. Nenhuma evidência, relação, status, nível ou prioridade foi modificado |
+| Não altera | nenhum dado do acervo. Nenhuma evidência, relação, status, nível ou prioridade foi modificado — nem na proposta, nem na aprovação |
 
 ---
 
 ## 0. O que este documento é e o que não é
+
+> **Aprovada em 2026-12-07.** O responsável pelo produto aprovou as faixas de §3, a regra de §6 e a convenção de leitura da relação, e autorizou a inserção no protocolo, que está feita (`protocolo-curadoria.md` v1.2, §4.1 e §4.2). Recusou verificação em código, que não foi criada. O texto abaixo é preservado como foi submetido, inclusive onde diz "proposta": o registro de §9 diz o que foi decidido.
 
 É a redação formal de duas regras que a Fase 4 deixou decididas em substância e não escritas em protocolo.
 
@@ -241,22 +243,29 @@ Não autoriza, no caso de Lobsang Rampa, apresentar as alegações de experiênc
 
 ## 8. O que não resolve
 
-- **Depende de F5.1.** O item 1 de §6 se apoia na régua de F1 proposta em F5.1 (`proposta-regua-f1-f4.md`), que está em deliberação. Se a régua for recusada, a conclusão "Sócrates pode ser F1" precisa ser rediscutida.
-- **Nenhum código verifica nada disto.** Não há checagem de passagem compartilhada, de declaração de mediação, nem contador de fontes por virtude. Tudo é regra documental, aplicada por revisão humana.
+- **Relação com F5.1.** O item 1 de §6 se apoia no critério de F1 que já está vigente no protocolo §3 por COR-18, e por isso não ficou pendente da deliberação de F5.1. O que F5.1 ainda submete é o procedimento de três perguntas e o saldo de 3 rebaixamentos e 1 promoção, **não aplicado**; PEN-N-07 continua aberta. Se o critério do Documento 14 §9.1 vier a ser emendado, a conclusão "Sócrates pode ser F1" precisa ser rediscutida.
+- **Nenhum código verifica nada disto, por decisão.** O responsável recusou verificação em código em 2026-12-07. Não há checagem de passagem compartilhada, de declaração de mediação, nem contador de fontes por virtude. As regras de §4.1 e §4.2 do protocolo são documentais e dependem inteiramente de revisão humana — é o custo aceito da decisão, e a consequência prática é que uma evidência que não declare a passagem compartilhada passa pelos 387 testes sem alarme.
 - **14 das 49 evidências não têm campo `limites`** — `EV-V17/V18/V21/V22/V35/V36/V48-aristoteles` e `EV-V02/V06/V10/V12/V18/V36/V48-platao`. Onde a declaração da regra 1 for exigida, o campo terá de ser criado. É trabalho de F5.4, com deliberação própria.
 - **A medição cobre só o lote 1.** 49 evidências para 189 relações. As 140 relações restantes não têm evidência, logo não têm passagem localizável: o número de pares compartilhados vai crescer quando elas forem trabalhadas.
 - **PEN-N-24 continua aberta** (`EV-V40-aristoteles` → F4, pendente de conferência do Livro V). Esta política não a resolve e não propõe F4 automático.
 - **Os limiares de 60, 700 e 3 000 caracteres são convenções.** Mudá-los muda a classificação de alguns dos 18 pares — especialmente `EV-V03/V05-socrates`, a 15 caracteres, e `EV-V23/V47-aristoteles`, a 75, que ficam perto da fronteira de 60.
 - **A distância em caracteres é medida na tradução inglesa consultada**, não no original grego nem numa edição paginada em português. A falta de fonte canônica de paginação é PEN-N-14, aberta.
 
-## 9. Decisões pedidas ao responsável
+## 9. Decisões tomadas pelo responsável (2026-12-07)
 
-1. **Faixas de §3** — aprovar os três limiares, alterá-los, ou recusar a ideia de faixas e aplicar as cinco regras uniformemente a qualquer passagem compartilhada.
-2. **Regra de §6** — aprovar a separação "a escala mede o texto, não a pessoa" e a convenção de leitura da relação; ou manter a questão aberta até decidir F5.1.
-3. **Inserção no protocolo** — se aprovadas, §3 e §6 entram no `protocolo-curadoria.md` como §4.1 e §4.2. A redação já está pronta nas seções correspondentes.
-4. **Verificação em código** — **não proposta aqui.** Se desejada, uma checagem de declaração de passagem compartilhada seria análoga à de PEN-N-21 (coerência obra–evidência–relação) e exigiria pedido explícito.
-5. **Correção das 14 evidências sem `limites`** — **não proposta aqui.** É alteração de dados do acervo, e a Fase 5.0 foi aberta sem mexer em dados.
+| Item | Decisão | Estado |
+|---|---|---|
+| Faixas de §3 — os três limiares | **aprovadas** | em vigor, protocolo §4.1 (COR-24) |
+| Regra de §6 — a escala mede o texto, não a pessoa | **aprovada** | em vigor, protocolo §4.2 (COR-25) |
+| Convenção de leitura da relação | **aprovada** | em vigor, protocolo §4.2 |
+| Inserção no protocolo | **autorizada** | feita; `protocolo-curadoria.md` passou a v1.2 |
+| Verificação em código | **recusada** — "não precisa verificação em código" | **nada foi criado.** As regras são documentais, aplicadas por revisão humana |
+| Correção das 14 evidências sem `limites` | não pedida aqui | permanece como trabalho de F5.4, com deliberação própria |
+
+PEN-N-10 e PEN-N-11 ficam **decididas** com esta aprovação.
+
+**O que a aprovação não alcança.** O saldo medido em F5.1 — 3 rebaixamentos, 1 promoção condicionada, 2 limites obrigatórios — **continua não aplicado**, e PEN-N-07 continua aberta. A conclusão do item 1 de §6 não depende dessa deliberação: ela se apoia no critério **já vigente** no protocolo §3, posto lá por COR-18, autorizado em 2026-12-07. O que F5.1 ainda submete é o procedimento de três perguntas e o saldo, não o critério.
 
 ## 10. Reversão
 
-Nada a reverter: nenhum dado foi alterado. Se a proposta for recusada, este documento permanece como registro da medição, e nenhuma evidência fica em estado diferente do de antes.
+Nenhum dado foi alterado, então não há dado a reverter. O que foi aplicado é texto de protocolo: reverter é remover §4.1 e §4.2 de `protocolo-curadoria.md` e voltar a versão para 1.1. Nenhuma evidência, relação, nível, prioridade, peso, snapshot ou critério de seleção fica em estado diferente do de antes, em nenhum dos dois caminhos.

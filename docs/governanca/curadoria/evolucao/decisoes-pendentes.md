@@ -15,12 +15,14 @@
 | DH-T, transversais | 21 | 6 | 15 |
 | DH-L, lote de legados e candidatos | 12 | 0 | 12 |
 | DH-H, pontuais de referências | 6 | 0 | 6 |
-| PEN-N, achados da Fase 4 | 24 | 9 | 15 |
-| **Total** | **63** | **15** | **48** |
+| PEN-N, achados da Fase 4 | 24 | 11 | 13 |
+| **Total** | **63** | **17** | **46** |
 
-Resolvidos até aqui: DH-T-01 (DEC-CUR-11), DH-T-02 (DEC-CUR-12), DH-T-03 (DEC-CUR-13, **em parte**), DH-T-04 (DEC-CUR-14, **em parte**), DH-T-05 (aplicada, sem registro), DH-T-12 (aplicada, sem registro) e PEN-N-06 (Wikipédia; decidida em 2026-12-07, aguardando número de DEC).
+Resolvidos até aqui: DH-T-01 (DEC-CUR-11), DH-T-02 (DEC-CUR-12), DH-T-03 (DEC-CUR-13, **em parte**), DH-T-04 (DEC-CUR-14, **em parte**), DH-T-05 (aplicada, sem registro), DH-T-12 (aplicada, sem registro), PEN-N-06 (Wikipédia; decidida em 2026-12-07, aguardando número de DEC) e **PEN-N-10 e PEN-N-11** (passagens compartilhadas e testemunhos; decididas em 2026-12-07 e já vigentes no protocolo §4.1 e §4.2, aguardando número de DEC).
 
 Os itens PEN-N-07 a PEN-N-19 vêm dos pareceres das frentes B, C1, C2 e D e **ainda não passaram pela contestação independente** prevista no protocolo §8. São registrados como pendências para não se perderem, não como conclusões firmadas.
+
+**Ressalva sobre PEN-N-10 e PEN-N-11.** As duas foram decididas em 2026-12-07 sem que os pareceres de origem tivessem passado por contestação independente. O que sustenta a decisão não é o parecer: é a medição refeita de forma reproduzível em F5.2, que corrigiu quatro números do registro anterior (COR-20 a COR-23). A revisão cruzada dos pareceres C1, C2 e D segue prevista em F5.3 e não foi dispensada.
 
 ## Deliberações do parecer consolidado da Fase 4 (2026-12-07)
 
@@ -163,7 +165,7 @@ As partes **não** resolvidas de DH-T-03 e DH-T-04 seguem abertas: o corpus expl
 
 **Recomendação.** (b). Pendência dentro de texto livre é frágil por construção. Altera schema: decisão humana.
 
-### PEN-N-10 — Teto de nível para relação apoiada em testemunho único (P2)
+### PEN-N-10 — Teto de nível para relação apoiada em testemunho único (P2) — **DECIDIDA em 2026-12-07**
 
 **Questão.** Oito das nove evidências de Sócrates usam um único testemunho, Platão. A relação é, na prática, personagem-de-Platão–virtude, e o limite registrado hoje resolve a autoria sem tocar no problema socrático: não diz que a Apologia é obra literária de defesa, nem menciona a divergência de Xenofonte e Aristófanes que o próprio ADR-CUR-04 já registra.
 
@@ -173,7 +175,7 @@ As partes **não** resolvidas de DH-T-03 e DH-T-04 seguem abertas: o corpus expl
 
 **Recomendação.** Adotar, porque é regra geral e não ajuste caso a caso. Depende de PEN-N-07.
 
-#### Estado: proposta submetida em 2026-12-07 (F5.2), **não decidida**
+#### Estado: **DECIDIDA em 2026-12-07.** Aprovada integralmente e em vigor no protocolo
 
 O responsável recusou o teto F2 universal antes de uma decisão explícita sobre o significado de F1. `fase-5/politica-passagens-compartilhadas-e-testemunhos.md` §6 propõe resolver a questão **sem teto**: a escala F1–F4 mede o que a obra sustenta, não o que a pessoa histórica possuía. A primeira pergunta tem nível; a segunda é declarada em `limites`, com rótulo epistemológico. Nenhuma das três evidências citadas acima cairia.
 
@@ -181,9 +183,11 @@ Escopo medido: **57 de 189 relações** têm autoria ou transmissão mediada —
 
 Constatado: as **9 de 9** evidências de Sócrates já declaram a mediação em `limites`. Confucio, Epicteto e Lao-Tsé não têm **nenhuma** evidência cadastrada, logo a regra é prospectiva para eles.
 
-Continua a depender de PEN-N-07.
+**Decisão.** Aprovada integralmente. Em vigor no `protocolo-curadoria.md` v1.2, §4.2 (COR-25): **não há teto de nível por mediação**; F1–F4 mede o que a obra sustenta, a pergunta histórica é declarada em `limites` com rótulo de §6, e a relação pensador–virtude passa a ter convenção de leitura declarada. As três evidências que a revisão propunha rebaixar — `EV-V02-socrates`, `EV-V33-socrates`, `EV-V36-socrates` — **permanecem como estão**, e nenhum dado foi alterado.
 
-### PEN-N-11 — Uma mesma frase sustentando duas ou três virtudes (P2)
+**Não depende mais de PEN-N-07.** O critério de F1 usado na decisão é o que já está vigente no protocolo §3 por COR-18. PEN-N-07 segue aberta quanto ao procedimento de três perguntas e ao saldo de F5.1, que continua não aplicado.
+
+### PEN-N-11 — Uma mesma frase sustentando duas ou três virtudes (P2) — **DECIDIDA em 2026-12-07**
 
 **Questão.** O protocolo §3 proíbe que uma obra fundamente cada virtude do autor. O lote 1 faz isso no nível da frase, em seis casos medidos: EN IV.7 numa única oração sustenta V35 (F1) e V19 (F2), e o mesmo capítulo ainda V40; EN III.3 sustenta V42, V15 e V41; República IV 430e–431b sustenta **dois F1** (V06 e V10); Apologia 21d sustenta V33 e V44 a 48 caracteres de distância; Apologia 38a sustenta V03 e V05 na mesma oração; Apologia 29d sustenta V02 e V36 no mesmo período.
 
@@ -193,7 +197,7 @@ Continua a depender de PEN-N-07.
 
 **Recomendação.** (c), com a declaração de (a) como obrigatória. Precede o lote 2.
 
-#### Estado: proposta submetida em 2026-12-07 (F5.2), **não decidida**
+#### Estado: **DECIDIDA em 2026-12-07.** Aprovada integralmente e em vigor no protocolo
 
 O responsável rejeitou a proibição absoluta e decidiu cinco pontos, porque uma passagem pode sustentar duas virtudes de maneira explícita e independente. `fase-5/politica-passagens-compartilhadas-e-testemunhos.md` §2 e §3 redigem a regra e propõem o critério verificável que faltava.
 
@@ -204,6 +208,10 @@ Duas correções ao que esta ficha e o parecer registravam: o agravante são **4
 A proposta aproxima-se da alternativa (c) sem adotá-la literalmente: em vez de "mesmo capítulo sim, mesma oração não", três faixas por distância medida, com a declaração de (a) obrigatória em todas. A proibição recai só sobre **contagem** — a mesma frase vale como uma fonte, não duas —, nunca sobre a existência do par.
 
 Os três limiares (60, 700 e 3 000 caracteres) são convenções escolhidas para separar os casos medidos, e estão declarados como tais.
+
+**Decisão.** Aprovada integralmente. Em vigor no `protocolo-curadoria.md` v1.2, §4.1 (COR-24): as cinco regras, as três faixas por distância medida e o formato de declaração no campo `limites`. Nenhuma das três alternativas originais foi adotada literalmente — (b) exigiria relocalizar e foi descartada; a solução aproxima-se de (c) com a declaração de (a) obrigatória em todas as faixas, mas por distância medida, não por fronteira de capítulo. Os 18 pares **permanecem como estão**: nenhum nível, prioridade ou status foi alterado.
+
+**Verificação em código recusada** pelo responsável na mesma decisão. A regra é documental e depende de revisão humana: uma evidência que não declare a passagem compartilhada passa pelos testes sem alarme.
 
 ### PEN-N-12 — Política editorial sobre fundadores e figuras objeto de culto (P1)
 

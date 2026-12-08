@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Versão | 1.3 |
+| Versão | 1.4 |
 | Data | 2026-12-07 |
 | Finalidade | Guardar o histórico de cada correção aplicada ao acervo, de modo que o valor anterior possa ser recuperado e o motivo compreendido. |
 | Regra | Nunca apagar linha. Uma correção superada é marcada como substituída, com o ID que a substituiu. |
@@ -125,3 +125,17 @@ Encontradas pela medição reproduzível de F5.2, que corrigiu números anotados
 | COR-23 | anotação preliminar de F5.2, não publicada | `priority: null` em `TV-V20-socrates` tratado como possível defeito de dado | `priority: null` é o valor correto de **45 das 189 relações**: cada uma das 48 virtudes tem exatamente uma relação prioridade 1, uma 2 e uma 3, e o resto é referência não ranqueada, peso 0,55 em `council.ts:234-239` | Verificado: 48 de 48 virtudes com exatamente {1, 2, 3}. Eu havia lido ausência de ranqueamento como dado faltando. Registrado aqui porque a anotação errada chegou a orientar a redação. |
 
 Nenhuma dessas correções mudou um número do acervo. A medição é reproduzível por `fase-5/medir-passagens.mjs`.
+
+## 7. Inserções no protocolo aprovadas em 2026-12-07 (F5.2)
+
+O responsável pelo produto aprovou integralmente a política de F5.2 e autorizou sua inserção no protocolo. Aprovou as faixas, a regra de testemunho e a convenção de leitura da relação; **recusou verificação em código**. `protocolo-curadoria.md` passou de v1.1 a v1.2. Nenhum dado de `src/data/` foi alterado.
+
+| ID | Onde | Valor anterior | Valor novo | Motivo |
+|---|---|---|---|---|
+| COR-24 | `protocolo-curadoria.md` §4.1 (nova) | nenhuma regra sobre passagem compartilhada; o protocolo só dizia que uma obra não fundamenta cada virtude do autor | as cinco regras decididas, a regra 4 explicitada como regra de **contagem**, três faixas por distância medida (≤60, 61–699, 700–3 000 caracteres) e formato de declaração em `limites` | PEN-N-11. O lote 1 compartilha passagem em 18 pares envolvendo 27 das 49 evidências, e não havia critério verificável para "compartilha passagem". Sem limiar, a regra fica indecidível: a Ética a Nicômaco tem 467 mil caracteres. |
+| COR-25 | `protocolo-curadoria.md` §4.2 (nova) | nenhuma regra sobre obra cujo autor não é a figura que a relação nomeia; a proposta em aberto era teto F2 universal | **F1–F4 mede o que a obra sustenta, não o que a pessoa histórica possuía**; a pergunta histórica é declarada em `limites` com rótulo de §6; convenção de leitura da relação; quatro fórmulas por categoria | PEN-N-10. O teto universal foi recusado por alterar nível sem decisão sobre o significado de F1. A separação das duas perguntas resolve o problema sem teto, e `EV-V02`, `EV-V33` e `EV-V36-socrates` permanecem como estão. |
+| COR-26 | `protocolo-curadoria.md` §3, regras de uso | nenhuma remissão | uma linha remetendo a §4.1 e §4.2, declarando que nenhuma das duas é teto de nível | §3 é onde se leem as regras da escala; sem a remissão, as duas situações novas ficariam invisíveis a quem consulta só a escala. |
+
+Nenhuma dessas inserções altera evidência, relação, status, nível, prioridade, peso, critério de seleção, schema ou snapshot. Reverter é remover §4.1 e §4.2 e voltar a versão para 1.1.
+
+**O que a aprovação não alcança.** O saldo de F5.1 — 3 rebaixamentos, 1 promoção condicionada, 2 limites obrigatórios — continua **não aplicado**, e PEN-N-07 continua aberta. As regras de §4.1 e §4.2 não têm verificação automática, por decisão: dependem de revisão humana.

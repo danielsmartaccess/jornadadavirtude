@@ -58,7 +58,7 @@ Nenhum agente aprova relação, habilita candidato ou altera a seleção. Isso �
 | `decisoes-pendentes.md` | fila de decisões humanas, com alternativas | à mão |
 | `politica-figuras-fundadoras-e-de-culto.md` | critério para fundadores e objetos de culto | à mão — **minuta, não vigente** |
 | `pareceres/fase-4/` | os cinco pareceres da Fase 4, cópia preservada | **subsídio, não decisão** |
-| `fase-5/` | entregas da deliberação metodológica | à mão — **propostas, não normas** |
+| `fase-5/` | entregas da deliberação metodológica | à mão — propostas; **F5.2 aprovada e vigente** no protocolo §4.1 e §4.2, F5.1 em deliberação |
 | `relatorio-evolucao.md` | diagnóstico consolidado de cada rodada | à mão, por rodada |
 
 As quatro matrizes são geradas por `scratchpad/fase4/gerar-matrizes.mjs` e **não devem ser editadas à mão**: edição manual produz número que não corresponde aos dados. Movê-las para o mecanismo de relatórios do projeto, como já acontece com `../inventario-relacoes-v1.md`, é a próxima melhoria recomendada.
