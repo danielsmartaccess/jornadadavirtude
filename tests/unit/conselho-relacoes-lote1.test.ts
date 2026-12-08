@@ -29,7 +29,10 @@ describe('lote 1 das relações (DEC-CUR-15)', () => {
   it('o conteúdo é o aprovado: 23 F1, 18 F2 e 8 F3', () => {
     const porNivel = (n: string) => evidencias.filter((e) => e.nivel === n).length;
     expect([porNivel('F1'), porNivel('F2'), porNivel('F3'), porNivel('F4')]).toEqual([23, 18, 8, 0]);
-    expect(impressao(evidencias)).toBe('77b60e1c');
+    // era '77b60e1c'; COR-17 corrigiu o trecho, a justificativa e os limites de EV-V40-aristoteles,
+    // que citava ‘who keeps faith in his agreements’ sem a negação em que a frase está. Nível, status,
+    // obra e relação inalterados: a contagem [23, 18, 8, 0] acima é a mesma.
+    expect(impressao(evidencias)).toBe('a316c921');
   });
 
   it('nada é validado: tudo em revisão, com localização, justificativa própria e revisor', () => {
