@@ -2,14 +2,14 @@ import { Suspense, useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { useSync } from './hooks';
 
-/** As seis áreas da plataforma (Documento 06, seção 3). */
+/** As cinco áreas da plataforma (Documento 06, seção 3; DEC-16). Diário e Histórico ficaram dentro de
+ * Virtudes; Dimensões e Bhagavad Gita ficaram dentro de Literatura e Desafios. */
 const AREAS = [
   { to: '/', label: 'Início', short: 'Início', end: true },
   { to: '/jornada', label: 'Minha Jornada', short: 'Jornada' },
   { to: '/virtudes', label: 'Virtudes', short: 'Virtudes' },
+  { to: '/literatura', label: 'Literatura e Desafios', short: 'Literatura' },
   { to: '/conselho', label: 'Conselho', short: 'Conselho' },
-  { to: '/diario', label: 'Diário', short: 'Diário' },
-  { to: '/historico', label: 'Histórico', short: 'Histórico' },
 ];
 
 type Theme = 'system' | 'light' | 'dark' | 'roxo';
@@ -120,7 +120,7 @@ export function Layout() {
         <p className="mt-1">A plataforma não atribui notas morais nem substitui apoio médico, psicológico ou jurídico.</p>
       </footer>
 
-      <nav aria-label="Áreas da plataforma" className="no-print fixed inset-x-0 bottom-0 z-40 grid grid-cols-6 border-t-2 border-ink bg-paper md:hidden" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+      <nav aria-label="Áreas da plataforma" className="no-print fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t-2 border-ink bg-paper md:hidden" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
         {AREAS.map((area) => (
           <NavLink
             key={area.to}

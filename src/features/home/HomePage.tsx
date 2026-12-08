@@ -60,7 +60,7 @@ export function HomePage() {
               <Link to="/jornada" className="btn">
                 {journey.status === 'ACTIVE' ? 'Continuar minha jornada' : journey.status === 'PAUSED' ? 'Ver jornada pausada' : 'Abrir rascunho da jornada'}
               </Link>
-              <Link to="/diario" className="btn btn-ghost">
+              <Link to="/virtudes/diario" className="btn btn-ghost">
                 Consultar meu diário
               </Link>
             </>
@@ -94,7 +94,7 @@ export function HomePage() {
               {virtude && (
                 <span className="flex items-center gap-3">
                   <EmblemaVirtude virtueId={virtude.id} cor={corDaFamilia(virtude.familyId)} size={52} />
-                  <AssinaturaVirtude cor={corDaFamilia(virtude.familyId)} relacoes={relacoesDeAnel(virtude.id)} size={88} />
+                  <AssinaturaVirtude cor={corDaFamilia(virtude.familyId)} relacoes={relacoesDeAnel(virtude.id)} size={88} coresDosCorpos />
                 </span>
               )}
               <div>
@@ -120,7 +120,7 @@ export function HomePage() {
             <p className="hint mt-3 text-nota">Os números indicam atividades registradas e participação no percurso. Não medem virtude nem valor pessoal.</p>
           </div>
           <div className="mt-4 flex flex-wrap gap-2">
-            <Link to="/diario?novo=1" className="btn btn-ghost btn-sm">
+            <Link to="/virtudes/diario?novo=1" className="btn btn-ghost btn-sm">
               Novo registro
             </Link>
             <Link to="/jornada?etapa=praticar" className="btn btn-ghost btn-sm">
@@ -138,7 +138,7 @@ export function HomePage() {
 
       {!journey && lastCompleted && (
         <Section title="Última jornada concluída">
-          <Link to={`/historico/${lastCompleted.id}`} className="card">
+          <Link to={`/virtudes/historico/${lastCompleted.id}`} className="card">
             <p className="font-display text-xl text-accent">{lastCompleted.virtueName}</p>
             <p className="meta">concluída em {formatDate(lastCompleted.completedOn)} · ver síntese</p>
           </Link>

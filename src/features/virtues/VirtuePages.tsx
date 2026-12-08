@@ -27,6 +27,7 @@ import {
 import type { Exercise } from '../../domain/types';
 import { normalize } from '../../shared/util';
 import { temAcaoVerPerfil } from '../council/acaoPerfil';
+import { VirtudesSubNav } from './VirtudesSubNav';
 
 const RELATION_LABEL = { D1: 'Relação primária', D2: 'Relação secundária', D3: 'Relação contextual' } as const;
 const P_LABEL = { P1: 'Fundamentação direta', P2: 'Contribuição relevante', P3: 'Perspectiva complementar', P4: 'Interpretação contemporânea' } as const;
@@ -64,17 +65,16 @@ export function VirtuesPage() {
     <>
       <PageHeader crumbs={[{ label: 'Virtudes' }]} title="Catálogo de virtudes" lede="48 virtudes em oito famílias. Uma virtude é uma disposição que se desenvolve pelo conhecimento, pela reflexão e pela prática.">
         <div className="mt-4 flex flex-wrap gap-2">
-          <Link to="/dimensoes" className="btn btn-ghost btn-sm">
-            As sete dimensões
+          <Link to="/literatura" className="btn btn-ghost btn-sm">
+            Literatura e Desafios: sete dimensões e Bhagavad Gita
           </Link>
           <Link to="/conselho/pensadores" className="btn btn-ghost btn-sm">
             Pensadores e referências
           </Link>
-          <Link to="/gita" className="btn btn-ghost btn-sm">
-            Leitura da Bhagavad Gita
-          </Link>
         </div>
       </PageHeader>
+
+      <VirtudesSubNav />
 
       <div role="group" aria-label="Atalhos do filtro" className="mb-4 flex flex-wrap gap-2">
         {families.map((f) => (
@@ -145,7 +145,7 @@ export function VirtuesPage() {
                     <div className="flex items-start gap-3">
                       <EmblemaVirtude virtueId={v.id} cor={corDaFamilia(v.familyId)} size={48} />
                       <h3 className="min-w-0 flex-1 uppercase tracking-wide">{v.name}</h3>
-                      <AssinaturaVirtude cor={corDaFamilia(v.familyId)} relacoes={relacoesDeAnel(v.id)} size={80} />
+                      <AssinaturaVirtude cor={corDaFamilia(v.familyId)} relacoes={relacoesDeAnel(v.id)} size={80} coresDosCorpos />
                     </div>
                     <p>{v.definition}</p>
                     <p className="meta mt-2">Conhecer esta virtude →</p>
@@ -172,7 +172,7 @@ export function VirtuePage() {
         <div className="mt-4 flex flex-wrap items-end gap-5">
           <EmblemaVirtude virtueId={virtue.id} cor={corDaFamilia(virtue.familyId)} size={104} />
           <SimboloFamilia familyId={virtue.familyId} size={48} />
-          <AssinaturaVirtude cor={corDaFamilia(virtue.familyId)} relacoes={relacoesDeAnel(virtue.id)} size={128} animado />
+          <AssinaturaVirtude cor={corDaFamilia(virtue.familyId)} relacoes={relacoesDeAnel(virtue.id)} size={128} animado coresDosCorpos />
           <p className="meta max-w-legenda">Os anéis são as sete dimensões. A espessura mostra o tipo de relação: primária, secundária, contextual ou sem relação registrada.</p>
         </div>
         <div className="mt-5 flex flex-wrap gap-3">
@@ -289,7 +289,7 @@ export function DimensionsPage() {
   return (
     <>
       <PageHeader
-        crumbs={[{ label: 'Virtudes', to: '/virtudes' }, { label: 'Dimensões' }]}
+        crumbs={[{ label: 'Literatura e Desafios', to: '/literatura' }, { label: 'Dimensões' }]}
         title="As sete dimensões do ser humano"
         lede="Um mapa filosófico para compreender o desenvolvimento humano de maneira integral."
       />
@@ -341,7 +341,7 @@ export function DimensionPage() {
   return (
     <>
       <PageHeader
-        crumbs={[{ label: 'Virtudes', to: '/virtudes' }, { label: 'Dimensões', to: '/dimensoes' }, { label: dimension.shortName }]}
+        crumbs={[{ label: 'Literatura e Desafios', to: '/literatura' }, { label: 'Dimensões', to: '/dimensoes' }, { label: dimension.shortName }]}
         title={dimension.name}
         lede={dimension.guidingQuestion}
       >

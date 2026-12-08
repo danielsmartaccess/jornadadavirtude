@@ -7,7 +7,7 @@
     <circle id="anel-4" cx="24" cy="24" r="13" stroke="currentColor" stroke-width="1" fill="none" />
     <circle id="anel-5" cx="24" cy="24" r="10" stroke="currentColor" stroke-width="1" fill="none" />
     <circle id="anel-6" cx="24" cy="24" r="7" stroke="currentColor" stroke-width="1" fill="none" />
-    <circle id="anel-7" cx="24" cy="24" r="4" stroke="var(--accent, #9a4c2a)" stroke-width="3" fill="var(--accent, #9a4c2a)" />
+    <circle id="anel-7" cx="24" cy="24" r="4" stroke="var(--corpo, #9a4c2a)" stroke-width="3" fill="var(--corpo, #9a4c2a)" />
   </defs>
   <use href="#anel-1" />
   <use href="#anel-2" />

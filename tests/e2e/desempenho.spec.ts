@@ -22,7 +22,7 @@ test('fontes do primeiro desenho são precarregadas no HTML (Gloock, Crimson Pro
   for (const [url, vezes] of pedidos) expect(vezes, `${url} baixada ${vezes} vezes`).toBe(1);
 });
 
-for (const rota of ['/virtudes', '/virtudes/V07', '/dimensoes', '/conselho/pensadores', '/diario', '/historico', '/configuracoes']) {
+for (const rota of ['/virtudes', '/virtudes/V07', '/virtudes/diario', '/virtudes/historico', '/literatura', '/dimensoes', '/conselho/pensadores', '/configuracoes']) {
   test(`sem salto de layout em ${rota} (celular, CLS abaixo de 0,1)`, async ({ page }) => {
     await page.setViewportSize(CELULAR_LIGHTHOUSE);
     await instalarMedidorDeCls(page);

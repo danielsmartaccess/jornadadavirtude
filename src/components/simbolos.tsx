@@ -1,10 +1,10 @@
 /* Símbolos da identidade visual (ver domain/identidade.ts). Decorativos: aria-hidden, porque o nome
  * da virtude, da dimensão ou do pensador já vem como texto ao lado. Traços em currentColor. */
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { atraso } from './movimento';
-import { corDaFamilia, emblemaDaTradicao, emblemaDaVirtude, estadosDosAneis, motivoDaFamilia, anelDaDimensao, type EmblemaTradicao, type EstadoAnel, type LeituraAnel, type MotivoFamilia, type TipoRelacaoDimensao } from '../domain/identidade';
+import { corDaFamilia, corDoCorpo, emblemaDaTradicao, emblemaDaVirtude, estadosDosAneis, motivoDaFamilia, anelDaDimensao, type EmblemaTradicao, type EstadoAnel, type LeituraAnel, type MotivoFamilia, type TipoRelacaoDimensao } from '../domain/identidade';
 
-function Base({ size, color, dado, children }: { size: number; color?: string; dado: string; children: ReactNode }) {
+function Base({ size, color, dado, style, children }: { size: number; color?: string; dado: string; style?: CSSProperties; children: ReactNode }) {
   return (
     <svg
       viewBox="0 0 48 48"
@@ -18,7 +18,7 @@ function Base({ size, color, dado, children }: { size: number; color?: string; d
       aria-hidden="true"
       focusable="false"
       data-simbolo={dado}
-      style={{ color, flexShrink: 0 }}
+      style={{ color, flexShrink: 0, ...style }}
     >
       {children}
     </svg>
@@ -89,7 +89,7 @@ export function AneisDimensao({ order, size = 112, animado = false }: { order: n
   if (!destaque) return null;
   const arquivo = ARQUIVO_ANEL_DIMENSAO[destaque];
   return (
-    <Base size={size} dado="dimensao">
+    <Base size={size} dado="dimensao" style={{ '--corpo': corDoCorpo(destaque) } as CSSProperties}>
       {[1, 2, 3, 4, 5, 6, 7].map((k) => {
         return (
           <use
@@ -185,15 +185,28 @@ const ESPESSURA_ANEL: Record<EstadoAnel, { width: number; dash?: string; opacity
   nenhuma: { width: 0.75, opacity: 0.35 },
 };
 
-/** Assinatura da virtude: os sete anéis, cada um com a espessura do tipo de relação (primária, secundária, contextual ou nenhuma). A forma diz o tipo; a cor só acompanha a família. */
-export function AssinaturaVirtude({ cor, relacoes, size = 128, rotulo = 'assinatura', animado = false }: { cor: string; relacoes: { dimensionOrder: number; tipo: TipoRelacaoDimensao }[]; size?: number; rotulo?: string; animado?: boolean }) {
+/** Assinatura da virtude: os sete anéis, cada um com a espessura do tipo de relação (primária, secundária, contextual ou nenhuma).
+ * A forma diz o tipo. A cor, por padrão, acompanha a família (`cor`); com `coresDosCorpos`, cada anel usa a cor fixa do seu
+ * corpo (mesma identidade cromática de `AneisDimensao`), já que o anel na posição i representa o corpo de ordem i + 1. */
+export function AssinaturaVirtude({ cor, relacoes, size = 128, rotulo = 'assinatura', animado = false, coresDosCorpos = false }: { cor: string; relacoes: { dimensionOrder: number; tipo: TipoRelacaoDimensao }[]; size?: number; rotulo?: string; animado?: boolean; coresDosCorpos?: boolean }) {
   const estados = estadosDosAneis(relacoes);
   return (
     <Base size={size} color={cor} dado={rotulo}>
       {estados.map((estado, i) => {
         const cfg = ESPESSURA_ANEL[estado];
         return (
-          <circle key={i} cx="24" cy="24" r={22 - 3 * i} strokeWidth={cfg.width} strokeDasharray={cfg.dash} opacity={cfg.opacity} className={animado ? 'anel-animado' : undefined} style={animado ? atraso(i) : undefined} />
+          <circle
+            key={i}
+            cx="24"
+            cy="24"
+            r={22 - 3 * i}
+            stroke={coresDosCorpos ? corDoCorpo(i + 1) : undefined}
+            strokeWidth={cfg.width}
+            strokeDasharray={cfg.dash}
+            opacity={cfg.opacity}
+            className={animado ? 'anel-animado' : undefined}
+            style={animado ? atraso(i) : undefined}
+          />
         );
       })}
     </Base>

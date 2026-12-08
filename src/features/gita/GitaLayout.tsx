@@ -11,7 +11,7 @@ import { useMenuCapitulos } from './useMenuCapitulos';
 export function GitaIntro() {
   return (
     <>
-      <PageHeader crumbs={[{ label: 'Bhagavad Gita' }]} title="Leitura da Bhagavad Gita" lede="Uma jornada em 18 capítulos, cada um com seis etapas de estudo." />
+      <PageHeader crumbs={[{ label: 'Literatura e Desafios', to: '/literatura' }, { label: 'Bhagavad Gita' }]} title="Leitura da Bhagavad Gita" lede="Uma jornada em 18 capítulos, cada um com seis etapas de estudo." />
       <p>
         Escolha um capítulo no menu para começar, por exemplo o <Link to="/gita/1">capítulo 1</Link>. Ao final, a parte dos <Link to={`/gita/${ROTA_ENSINAMENTOS}`}>Ensinamentos de Krishna</Link>.
       </p>

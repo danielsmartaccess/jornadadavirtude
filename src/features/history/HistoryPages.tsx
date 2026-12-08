@@ -1,10 +1,12 @@
-/* Tela 10 — Histórico de jornadas e síntese (Documento 06, seções 13.4 e 14; RF-103 a RF-118; US-009). */
+/* Tela 10 — Histórico de jornadas e síntese, dentro de Virtudes desde a reorganização de 2026-12-08
+ * (Documento 06, seções 13.4 e 14, e DEC-16; RF-103 a RF-118; US-009). */
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useRun, useToast, useUserData } from '../../app/hooks';
 import { archiveJourney, entriesOf, reviewsOf, sessionsOf, unarchiveJourney } from '../../application/useCases';
 import { AneisDimensao } from '../../components/simbolos';
 import { Accordion, EmptyState, Notice, PageHeader, Section, Tag } from '../../components/ui';
+import { VirtudesSubNav } from '../virtues/VirtudesSubNav';
 import { dimensions, getExercise, getThinker, getVirtue, virtueDimensions, getDimension } from '../../domain/catalog';
 import { registrosPorDimensao, virtudesNaOrdem, type RelacaoVirtudeDimensao } from '../../domain/historico';
 import { canArchiveJourney, entryTypeLabel, INVESTIGATION_BLOCKS, isArchived, isOpenJourney, journeyStats, sortByDateDesc, STAGE_STATES, STAGES, STATUS_LABEL, virtueTrail } from '../../domain/journey';
@@ -21,7 +23,7 @@ const EVENT_LABEL: Record<string, string> = {
 
 function JourneyCard({ journey }: { journey: Journey }) {
   return (
-    <Link to={`/historico/${journey.id}`} className="card">
+    <Link to={`/virtudes/historico/${journey.id}`} className="card">
       <div className="flex flex-wrap items-center gap-2">
         <Tag accent>{STATUS_LABEL[journey.status]}</Tag>
         {isArchived(journey) && <Tag>Arquivada</Tag>}
@@ -78,7 +80,8 @@ export function HistoryPage() {
 
   return (
     <>
-      <PageHeader crumbs={[{ label: 'Histórico' }]} title="Histórico de jornadas" lede="A memória do seu percurso. Uma nova jornada nunca apaga a anterior." />
+      <PageHeader crumbs={[{ label: 'Virtudes', to: '/virtudes' }, { label: 'Histórico' }]} title="Histórico de jornadas" lede="A memória do seu percurso. Uma nova jornada nunca apaga a anterior." />
+      <VirtudesSubNav />
       {journeys.length === 0 && (
         <EmptyState title="Nenhuma jornada ainda">
           <Link to="/jornada/nova">Inicie sua primeira jornada</Link>.
@@ -141,7 +144,7 @@ export function JourneyDetailPage() {
   const run = useRun();
   const toast = useToast();
   const journey = data.journeys.find((j) => j.id === id);
-  if (!journey) return <EmptyState title="Jornada não encontrada">Volte ao <Link to="/historico">histórico</Link>.</EmptyState>;
+  if (!journey) return <EmptyState title="Jornada não encontrada">Volte ao <Link to="/virtudes/historico">histórico</Link>.</EmptyState>;
 
   const stats = journeyStats(journey, data);
   const entries = sortByDateDesc(entriesOf(data, journey.id));
@@ -163,7 +166,7 @@ export function JourneyDetailPage() {
 
   return (
     <>
-      <PageHeader crumbs={[{ label: 'Histórico', to: '/historico' }, { label: journey.virtueName }]} title={journey.title}>
+      <PageHeader crumbs={[{ label: 'Virtudes', to: '/virtudes' }, { label: 'Histórico', to: '/virtudes/historico' }, { label: journey.virtueName }]} title={journey.title}>
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <Tag accent>{STATUS_LABEL[journey.status]}</Tag>
           {isArchived(journey) && <Tag>Arquivada</Tag>}
@@ -280,7 +283,7 @@ export function JourneyDetailPage() {
           </ul>
           {entries.length > 0 && (
             <p className="no-print mt-3">
-              <Link to={`/diario?jornada=${journey.id}`}>Abrir estes registros no diário</Link>
+              <Link to={`/virtudes/diario?jornada=${journey.id}`}>Abrir estes registros no diário</Link>
             </p>
           )}
         </Accordion>

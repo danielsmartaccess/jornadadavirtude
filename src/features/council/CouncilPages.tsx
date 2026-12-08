@@ -385,7 +385,7 @@ export function SessionPage() {
             </button>
           )}
           {journey && (
-            <Link to={isOpenJourney(journey) ? '/jornada?etapa=refletir' : `/historico/${journey.id}`} className="btn btn-ghost btn-sm">
+            <Link to={isOpenJourney(journey) ? '/jornada?etapa=refletir' : `/virtudes/historico/${journey.id}`} className="btn btn-ghost btn-sm">
               Retornar à jornada
             </Link>
           )}

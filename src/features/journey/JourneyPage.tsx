@@ -45,7 +45,7 @@ export function JourneyPage() {
               Explorar as virtudes
             </Link>
             {data.journeys.length > 0 && (
-              <Link to="/historico" className="btn btn-ghost">
+              <Link to="/virtudes/historico" className="btn btn-ghost">
                 Ver histórico
               </Link>
             )}
@@ -73,7 +73,7 @@ export function JourneyPage() {
           {virtude && (
             <span className="flex items-center gap-2">
               <EmblemaVirtude virtueId={virtude.id} cor={corDaFamilia(virtude.familyId)} size={34} />
-              <AssinaturaVirtude cor={corDaFamilia(virtude.familyId)} relacoes={relacoesDeAnel(virtude.id)} size={56} />
+              <AssinaturaVirtude cor={corDaFamilia(virtude.familyId)} relacoes={relacoesDeAnel(virtude.id)} size={56} coresDosCorpos />
             </span>
           )}
           <span className="meta">
@@ -193,8 +193,8 @@ export function JourneyPage() {
           <div>
             <dt className="label">Atalhos</dt>
             <dd className="flex flex-wrap gap-x-4">
-              <Link to="/diario?novo=1">Novo registro no diário</Link>
-              <Link to={`/historico/${journey.id}`}>Síntese da jornada</Link>
+              <Link to="/virtudes/diario?novo=1">Novo registro no diário</Link>
+              <Link to={`/virtudes/historico/${journey.id}`}>Síntese da jornada</Link>
             </dd>
           </div>
         </dl>

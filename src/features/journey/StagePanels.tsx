@@ -350,7 +350,7 @@ function ExerciseCard({ journey, option }: PanelProps & { option: ExerciseOption
           )}
           {active && (
             <>
-              <Link to={`/diario?novo=1&exercicio=${exercise.id}`} className="btn btn-sm">
+              <Link to={`/virtudes/diario?novo=1&exercicio=${exercise.id}`} className="btn btn-sm">
                 Registrar experiência
               </Link>
               <button type="button" className="btn btn-ghost btn-sm" onClick={() => run((d) => archiveExercise(d, journey.id, exercise.id), 'Exercício arquivado.')}>
@@ -424,10 +424,10 @@ function Registrar({ journey }: PanelProps) {
     <>
       <p>O diário recebe registros em qualquer etapa. É voluntário: a ausência de registros não significa ausência de prática, e não impede a continuidade da jornada.</p>
       <div className="mt-4 flex flex-wrap gap-3">
-        <Link to="/diario?novo=1" className="btn">
+        <Link to="/virtudes/diario?novo=1" className="btn">
           Novo registro
         </Link>
-        <Link to={`/diario?jornada=${journey.id}`} className="btn btn-ghost">
+        <Link to={`/virtudes/diario?jornada=${journey.id}`} className="btn btn-ghost">
           Ver registros desta jornada ({entries.length})
         </Link>
       </div>
@@ -503,7 +503,7 @@ function Revisar({ journey }: PanelProps) {
 
   function conclude() {
     const review: Review = { ...blankReview(journey.id), kind: 'final', periodStart: journey.startedOn, ...final };
-    if (run((d) => completeJourney(d, review, today()), 'Jornada concluída. Ela continua disponível no histórico.')) navigate(`/historico/${journey.id}`);
+    if (run((d) => completeJourney(d, review, today()), 'Jornada concluída. Ela continua disponível no histórico.')) navigate(`/virtudes/historico/${journey.id}`);
   }
 
   return (

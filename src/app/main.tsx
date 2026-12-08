@@ -1,6 +1,6 @@
 import { lazy, StrictMode, type ComponentType } from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import '../styles/globals.css';
 import { HomePage } from '../features/home/HomePage';
 import { initSync } from '../infrastructure/sync';
@@ -31,11 +31,25 @@ const DimensionPage = pagina(() => import('../features/virtues/VirtuePages'), 'D
 const DimensionsPage = pagina(() => import('../features/virtues/VirtuePages'), 'DimensionsPage');
 const VirtuePage = pagina(() => import('../features/virtues/VirtuePages'), 'VirtuePage');
 const VirtuesPage = pagina(() => import('../features/virtues/VirtuePages'), 'VirtuesPage');
+const LiteraturaPage = pagina(() => import('../features/literatura/LiteraturaPage'), 'LiteraturaPage');
 
 void initSync();
 
 function NotFound() {
   return <EmptyState title="Página não encontrada">Use o menu para voltar a uma das áreas da plataforma.</EmptyState>;
+}
+
+/* URLs antigas de Diário e Histórico (pré-reorganização de 2026-12-08, DEC-16): preservam o id e a
+ * query string (ex.: /diario?novo=1), para não quebrar links e favoritos existentes. */
+function RedirectPreservandoConsulta({ para }: { para: string }) {
+  const { search } = useLocation();
+  return <Navigate to={`${para}${search}`} replace />;
+}
+
+function RedirectHistoricoId() {
+  const { id = '' } = useParams();
+  const { search } = useLocation();
+  return <Navigate to={`/virtudes/historico/${id}${search}`} replace />;
 }
 
 createRoot(document.getElementById('root')!).render(
@@ -48,16 +62,21 @@ createRoot(document.getElementById('root')!).render(
             <Route path="jornada" element={<JourneyPage />} />
             <Route path="jornada/nova" element={<StartJourneyPage />} />
             <Route path="virtudes" element={<VirtuesPage />} />
+            <Route path="virtudes/diario" element={<DiaryPage />} />
+            <Route path="virtudes/historico" element={<HistoryPage />} />
+            <Route path="virtudes/historico/:id" element={<JourneyDetailPage />} />
             <Route path="virtudes/:id" element={<VirtuePage />} />
+            <Route path="literatura" element={<LiteraturaPage />} />
             <Route path="dimensoes" element={<DimensionsPage />} />
             <Route path="dimensoes/:id" element={<DimensionPage />} />
             <Route path="conselho" element={<CouncilPage />} />
             <Route path="conselho/sessoes/:id" element={<SessionPage />} />
             <Route path="conselho/pensadores" element={<ThinkersPage />} />
             <Route path="conselho/pensadores/:id" element={<ThinkerPage />} />
-            <Route path="diario" element={<DiaryPage />} />
-            <Route path="historico" element={<HistoryPage />} />
-            <Route path="historico/:id" element={<JourneyDetailPage />} />
+            {/* Diário e Histórico viveram em rotas de primeiro nível antes da reorganização de 2026-12-08 (DEC-16). */}
+            <Route path="diario" element={<RedirectPreservandoConsulta para="/virtudes/diario" />} />
+            <Route path="historico" element={<RedirectPreservandoConsulta para="/virtudes/historico" />} />
+            <Route path="historico/:id" element={<RedirectHistoricoId />} />
             <Route path="gita" element={<GitaLayout />}>
               <Route index element={<GitaIntro />} />
               <Route path="ensinamentos" element={<EnsinamentosPage />} />

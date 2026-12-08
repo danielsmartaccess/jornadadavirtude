@@ -2,7 +2,7 @@
   <title>Vital ou energético</title>
   <defs>
     <circle id="anel-1" cx="24" cy="24" r="22" stroke="currentColor" stroke-width="1" fill="none" />
-    <circle id="anel-2" cx="24" cy="24" r="19" stroke="var(--accent, #9a4c2a)" stroke-width="3" fill="none" />
+    <circle id="anel-2" cx="24" cy="24" r="19" stroke="var(--corpo, #9a4c2a)" stroke-width="3" fill="none" />
     <circle id="anel-3" cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1" fill="none" />
     <circle id="anel-4" cx="24" cy="24" r="13" stroke="currentColor" stroke-width="1" fill="none" />
     <circle id="anel-5" cx="24" cy="24" r="10" stroke="currentColor" stroke-width="1" fill="none" />

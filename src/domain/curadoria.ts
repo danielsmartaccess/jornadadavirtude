@@ -377,6 +377,70 @@ export function problemasDaEvidencia(
   return p;
 }
 
+/* ------------------------------------------------------------------------- */
+/* Coerência obra–evidência–relação (PEN-N-21)                                */
+/* ------------------------------------------------------------------------- */
+
+/** Situação da obra citada por uma evidência frente às obras que a relação declara.
+ *
+ *  **Aviso de curadoria, não gate.** `problemasDaEvidencia` não consulta isto e nenhuma
+ *  situação aqui retira relação da seleção do Conselho. A distinção que motiva a função:
+ *  integridade referencial (o ID existe) não é integridade curatorial (a obra sustenta
+ *  aquela virtude). Uma evidência pode apontar para obra existente, de pensador correto,
+ *  e ainda assim não ser a obra que a relação declara. */
+export type CoerenciaObra =
+  /** A obra da evidência está entre as `workIds` da relação. */
+  | 'coerente'
+  /** A relação não declara obra alguma; a evidência a descreve por extenso. Rota prevista
+   *  enquanto PEN-N-05 não for decidida: não é divergência. */
+  | 'relacao_sem_obra'
+  /** A evidência descreve a obra por extenso, mas a relação declara obras do catálogo.
+   *  Texto livre e ID não são comparáveis por máquina: exige conferência humana. */
+  | 'descricao_nao_comparavel'
+  /** A obra da evidência **não** está entre as `workIds` da relação. Divergência dura. */
+  | 'fora_da_relacao'
+  /** A evidência não aponta obra nenhuma. */
+  | 'sem_obra';
+
+export const COERENCIA_OBRA: Record<CoerenciaObra, string> = {
+  coerente: 'a obra da evidência é uma das declaradas pela relação',
+  relacao_sem_obra: 'a relação não declara obra; a evidência a descreve por extenso',
+  descricao_nao_comparavel: 'a evidência descreve a obra por extenso e a relação declara obras do catálogo',
+  fora_da_relacao: 'a obra da evidência não está entre as declaradas pela relação',
+  sem_obra: 'a evidência não aponta obra',
+};
+
+export function coerenciaObraRelacao(
+  e: EvidenciaRelacao,
+  ctx: { relacoes?: ThinkerVirtue[] } = {},
+): CoerenciaObra {
+  const relacoes = ctx.relacoes ?? thinkerVirtues;
+  const daRelacao = relacoes.find((r) => r.id === e.relacaoId)?.workIds ?? [];
+  if (e.obraId) {
+    if (daRelacao.length === 0) return 'relacao_sem_obra';
+    return daRelacao.includes(e.obraId) ? 'coerente' : 'fora_da_relacao';
+  }
+  if (e.obraDescricao?.trim()) {
+    return daRelacao.length === 0 ? 'relacao_sem_obra' : 'descricao_nao_comparavel';
+  }
+  return 'sem_obra';
+}
+
+/** Evidências que pedem atenção quanto à obra, agrupadas por situação. As situações
+ *  `coerente` e `relacao_sem_obra` não aparecem: não são divergência. */
+export function incoerenciasObraRelacao(
+  lista: EvidenciaRelacao[] = evidencias,
+  ctx: { relacoes?: ThinkerVirtue[] } = {},
+): Map<CoerenciaObra, string[]> {
+  const fora = new Map<CoerenciaObra, string[]>();
+  for (const e of lista) {
+    const situacao = coerenciaObraRelacao(e, ctx);
+    if (situacao === 'coerente' || situacao === 'relacao_sem_obra') continue;
+    fora.set(situacao, [...(fora.get(situacao) ?? []), e.id]);
+  }
+  return fora;
+}
+
 /** Uma relação só pode constar como validada se tiver ao menos uma evidência validada e consistente. */
 export function validacaoTemFonte(relacao: ThinkerVirtue, lista: EvidenciaRelacao[] = evidencias): boolean {
   if (relacao.status !== 'validada') return true;

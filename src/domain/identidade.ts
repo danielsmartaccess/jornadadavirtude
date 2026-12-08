@@ -59,6 +59,24 @@ export function anelDaDimensao(order: number): number | null {
   return Number.isInteger(order) && order >= 1 && order <= 7 ? order : null;
 }
 
+/** Identidade cromática dos sete corpos (dimensões): convenção visual própria da Jornada da Virtude,
+ * fixa em qualquer tema. Não indica equivalência com os chakras ou com qualquer outra tradição. */
+const CORES_CORPO: Record<number, string> = {
+  1: '#E53935',
+  2: '#F28C28',
+  3: '#F4D03F',
+  4: '#43A66B',
+  5: '#3686C8',
+  6: '#4945A8',
+  7: '#8954B8',
+};
+
+/** Cor fixa do corpo pela ordem (1 a 7). Fallback neutro para ordens fora do padrão. */
+export function corDoCorpo(order: number): string {
+  const n = anelDaDimensao(order);
+  return n ? CORES_CORPO[n] : '#9a4c2a';
+}
+
 /** Tipo de relação entre virtude e dimensão, da mais forte para a mais fraca (Documento 04). */
 export type TipoRelacaoDimensao = 'D1' | 'D2' | 'D3';
 export type EstadoAnel = 'primaria' | 'secundaria' | 'contextual' | 'nenhuma';

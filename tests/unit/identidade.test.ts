@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { families, councilMembers, dimensions, virtues } from '../../src/domain/catalog';
-import { anelDaDimensao, corDaFamilia, emblemaDaTradicao, estadosDosAneis, motivoDaFamilia, MOTIVO_FAMILIA, numeroDaFamilia } from '../../src/domain/identidade';
+import { anelDaDimensao, corDaFamilia, corDoCorpo, emblemaDaTradicao, estadosDosAneis, motivoDaFamilia, MOTIVO_FAMILIA, numeroDaFamilia } from '../../src/domain/identidade';
 
 describe('identidade das famílias', () => {
   it('toda família da base tem cor e motivo próprios', () => {
@@ -34,6 +34,24 @@ describe('anéis das dimensões', () => {
     expect(anelDaDimensao(0)).toBeNull();
     expect(anelDaDimensao(8)).toBeNull();
     expect(anelDaDimensao(2.5)).toBeNull();
+  });
+});
+
+describe('identidade cromática dos sete corpos', () => {
+  it('cada dimensão da base tem uma cor própria, fixa e diferente das demais', () => {
+    expect(dimensions).toHaveLength(7);
+    const cores = dimensions.map((d) => corDoCorpo(d.order));
+    for (const c of cores) expect(c).toMatch(/^#[0-9A-Fa-f]{6}$/);
+    expect(new Set(cores).size).toBe(dimensions.length);
+  });
+
+  it('a cor de cada ordem é estável entre chamadas (convenção fixa, não dependente de tema)', () => {
+    for (const d of dimensions) expect(corDoCorpo(d.order)).toBe(corDoCorpo(d.order));
+  });
+
+  it('ordens fora de 1 a 7 recebem a cor neutra de reserva', () => {
+    expect(corDoCorpo(0)).toBe('#9a4c2a');
+    expect(corDoCorpo(8)).toBe('#9a4c2a');
   });
 });
 
