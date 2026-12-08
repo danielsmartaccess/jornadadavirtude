@@ -13,7 +13,7 @@ Os lotes de 140 relações não começam antes de F5.1 estar decidida.
 
 | Item | Documento | Estado |
 |---|---|---|
-| F5.1 | [`proposta-regua-f1-f4.md`](proposta-regua-f1-f4.md) — harmonização do Documento 14 §9.1 com o protocolo §3, com procedimento de três perguntas e saldo medido | proposta, aguardando deliberação |
+| F5.1 | [`proposta-regua-f1-f4.md`](proposta-regua-f1-f4.md) — harmonização do Documento 14 §9.1 com o protocolo §3, com procedimento de três perguntas e saldo medido | **contestada em 2026-12-08** (§8 do documento, seis citações e dois casos de fronteira reabertos na fonte, nenhuma refutada); aguardando a decisão entre as opções A/B/C de §6 |
 | F5.2 | [`politica-passagens-compartilhadas-e-testemunhos.md`](politica-passagens-compartilhadas-e-testemunhos.md) — regra de cinco pontos redigida, faixas por distância medida, e a separação entre o que a escala mede e o que é declarado | **aprovada em 2026-12-07 e vigente** no protocolo §4.1 e §4.2 (COR-24 a COR-26). Fecha PEN-N-10 e PEN-N-11 |
 | F5.3 | revisão cruzada dos pareceres C1, C2 e D por agente independente (protocolo §8) | **contestação concluída em 2026-12-07**; objeções e limites em [relatório F5.3](F5.3_revisao-cruzada-C1-C2-D.md) e divergências abertas DIV-38 a DIV-48 em `registro-divergencias.md` §8; nenhuma decisão ou alteração de dados |
 | F5.4 | pendências documentais do lote 1 | **concluída em 2026-12-08**; declarações de passagem aplicadas aos 18 pares/27 evidências em [relatório F5.4](F5.4_declaracoes-passagens-lote1.md), com histórico COR-27; somente `limites` alterado |
