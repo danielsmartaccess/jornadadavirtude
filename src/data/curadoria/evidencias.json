@@ -12,7 +12,7 @@
       "tipoRelacao": "direta",
       "nivel": "F1",
       "status": "em_revisao",
-      "limites": "Phronesis é excelência de deliberação, não cautela.",
+      "limites": "Phronesis é excelência de deliberação, não cautela. Compartilha passagem com EV-V02-aristoteles (mesma região); o aspecto que sustenta esta virtude é a sabedoria prática como estado verdadeiro e raciocinado para agir sobre bens humanos.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -27,7 +27,7 @@
       "tipoRelacao": "direta",
       "nivel": "F1",
       "status": "em_revisao",
-      "limites": "Sophia é teórica; a orientação da ação cabe à phronesis.",
+      "limites": "Sophia é teórica; a orientação da ação cabe à phronesis. Compartilha passagem com EV-V01-aristoteles (mesma região); o aspecto que sustenta esta virtude é a sabedoria teórica como união de razão intuitiva e conhecimento científico.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -57,7 +57,7 @@
       "tipoRelacao": "direta",
       "nivel": "F1",
       "status": "em_revisao",
-      "limites": "Trata sobretudo dos prazeres corporais.",
+      "limites": "Trata sobretudo dos prazeres corporais. Compartilha passagem com EV-V34-aristoteles (adjacente); o aspecto que sustenta esta virtude é a temperança como meio-termo relativo aos prazeres corporais.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -162,7 +162,7 @@
       "tipoRelacao": "interpretacao-curatorial",
       "nivel": "F3",
       "status": "em_revisao",
-      "limites": "O texto não trata de sustentar decisões no tempo.",
+      "limites": "O texto não trata de sustentar decisões no tempo. Compartilha passagem com EV-V41-aristoteles (mesma região); o aspecto que sustenta esta virtude é a escolha como desejo deliberado de coisas que estão em nosso poder. Compartilha passagem com EV-V21-aristoteles (mesma região); o aspecto que sustenta esta virtude é a escolha deliberada de coisas que estão em nosso poder.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -205,7 +205,7 @@
       "tipoRelacao": "conceitual",
       "nivel": "F2",
       "status": "em_revisao",
-      "limites": "Trata de como a pessoa se apresenta; fraude em acordos pertence à justiça.",
+      "limites": "Trata de como a pessoa se apresenta; fraude em acordos pertence à justiça. Compartilha passagem com EV-V35-aristoteles (mesma frase); o aspecto que sustenta esta virtude é veracidade na vida e na palavra como meio-termo. A frase conta como uma fonte, não como duas confirmações independentes. Compartilha passagem com EV-V40-aristoteles (adjacente); o aspecto que sustenta esta virtude é a veracidade na vida e na palavra, tratada como meio-termo.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -236,7 +236,8 @@
       "nivel": "F1",
       "status": "em_revisao",
       "revisor": "Responsável pelo produto (revisão editorial)",
-      "dataRevisao": "2026-12-07"
+      "dataRevisao": "2026-12-07",
+      "limites": "Compartilha passagem com EV-V15-aristoteles (mesma região); o aspecto que sustenta esta virtude é virtude e vício estarem em nosso poder, base da responsabilidade pelas escolhas."
     },
     {
       "id": "EV-V22-aristoteles",
@@ -263,7 +264,7 @@
       "tipoRelacao": "interpretacao-curatorial",
       "nivel": "F3",
       "status": "em_revisao",
-      "limites": "Fidelidade não é tratada como virtude.",
+      "limites": "Fidelidade não é tratada como virtude. Compartilha passagem com EV-V47-aristoteles (adjacente); o aspecto que sustenta esta virtude é a duração da amizade fundada na virtude, enquanto ambos permanecem bons.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -308,7 +309,7 @@
       "tipoRelacao": "interpretacao-curatorial",
       "nivel": "F3",
       "status": "em_revisao",
-      "limites": "Menção breve, sem tratamento da curiosidade.",
+      "limites": "Menção breve, sem tratamento da curiosidade. Compartilha passagem com EV-V06-aristoteles (adjacente); o aspecto que sustenta esta virtude é a menção breve ao amor de aprender entre prazeres da alma, sem tratamento da curiosidade.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -324,7 +325,8 @@
       "nivel": "F1",
       "status": "em_revisao",
       "revisor": "Responsável pelo produto (revisão editorial)",
-      "dataRevisao": "2026-12-07"
+      "dataRevisao": "2026-12-07",
+      "limites": "Compartilha passagem com EV-V19-aristoteles (mesma frase); o aspecto que sustenta esta virtude é nomear a coisa pelo próprio nome, sem exagerar nem diminuir o que tem. A frase conta como uma fonte, não como duas confirmações independentes. Compartilha passagem com EV-V40-aristoteles (adjacente); o aspecto que sustenta esta virtude é a precisão de chamar cada coisa pelo próprio nome."
     },
     {
       "id": "EV-V36-aristoteles",
@@ -351,7 +353,7 @@
       "tipoRelacao": "conceitual",
       "nivel": "F2",
       "status": "em_revisao",
-      "limites": "Habituação não é o mesmo que disciplina como esforço.",
+      "limites": "Habituação não é o mesmo que disciplina como esforço. Compartilha passagem com EV-V39-aristoteles (adjacente); o aspecto que sustenta esta virtude é a aquisição das virtudes pelo exercício repetido.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -366,7 +368,7 @@
       "tipoRelacao": "interpretacao-curatorial",
       "nivel": "F3",
       "status": "em_revisao",
-      "limites": "Diligência não é tratada como virtude.",
+      "limites": "Diligência não é tratada como virtude. Compartilha passagem com EV-V38-aristoteles (adjacente); o aspecto que sustenta esta virtude é a relação entre qualidade da prática e qualidade do resultado, como aproximação ao cuidado na execução.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -381,7 +383,7 @@
       "tipoRelacao": "interpretacao-curatorial",
       "nivel": "F3",
       "status": "em_revisao",
-      "limites": "Aristóteles não nomeia a virtude do compromisso em nenhum ponto desta obra. A única passagem que menciona cumprir acordos é esta, e nela o cumprimento é excluído da veracidade e remetido ao domínio da justiça, sem que a virtude responsável seja nomeada. Busca pelos termos ‘agreement’ e ‘contract’ nos dez livros desta edição: as ocorrências dos livros VIII e IX tratam de queixas em amizades por termos combinados, e a do livro V trata da moeda como unidade fixada por convenção. Se o compromisso pertence à justiça, a referência apropriada seria o livro V, que esta revisão não conferiu para este fim. Esta evidência vale como remissão, não como fundamento.",
+      "limites": "Aristóteles não nomeia a virtude do compromisso em nenhum ponto desta obra. A única passagem que menciona cumprir acordos é esta, e nela o cumprimento é excluído da veracidade e remetido ao domínio da justiça, sem que a virtude responsável seja nomeada. Busca pelos termos ‘agreement’ e ‘contract’ nos dez livros desta edição: as ocorrências dos livros VIII e IX tratam de queixas em amizades por termos combinados, e a do livro V trata da moeda como unidade fixada por convenção. Se o compromisso pertence à justiça, a referência apropriada seria o livro V, que esta revisão não conferiu para este fim. Esta evidência vale como remissão, não como fundamento. Compartilha passagem com EV-V19-aristoteles (adjacente); o aspecto que sustenta esta virtude é a cláusula que exclui o cumprimento de acordos da veracidade e o remete à justiça; remissão, não fundamento positivo de compromisso. Compartilha passagem com EV-V35-aristoteles (adjacente); o aspecto que sustenta esta virtude é a cláusula que exclui o cumprimento de acordos da veracidade e o remete à justiça; remissão, não fundamento positivo de compromisso.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -396,7 +398,7 @@
       "tipoRelacao": "interpretacao-curatorial",
       "nivel": "F3",
       "status": "em_revisao",
-      "limites": "Não trata de começar sem estímulo externo.",
+      "limites": "Não trata de começar sem estímulo externo. Compartilha passagem com EV-V15-aristoteles (mesma região); o aspecto que sustenta esta virtude é a pessoa como princípio móvel das próprias ações, sem afirmar início sem estímulo externo. Compartilha passagem com EV-V42-aristoteles (mesma região); o aspecto que sustenta esta virtude é a pessoa como princípio móvel das próprias ações.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -411,7 +413,7 @@
       "tipoRelacao": "conceitual",
       "nivel": "F2",
       "status": "em_revisao",
-      "limites": "Não é a autonomia no sentido moderno.",
+      "limites": "Não é a autonomia no sentido moderno. Compartilha passagem com EV-V41-aristoteles (mesma região); o aspecto que sustenta esta virtude é deliberar sobre o que está em nosso poder, sem equiparar ao sentido moderno de autonomia.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -426,7 +428,7 @@
       "tipoRelacao": "conceitual",
       "nivel": "F2",
       "status": "em_revisao",
-      "limites": "Philia não equivale a “amor” em português.",
+      "limites": "Philia não equivale a “amor” em português. Compartilha passagem com EV-V23-aristoteles (adjacente); o aspecto que sustenta esta virtude é querer o bem do amigo por ele mesmo.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -471,7 +473,8 @@
       "nivel": "F1",
       "status": "em_revisao",
       "revisor": "Responsável pelo produto (revisão editorial)",
-      "dataRevisao": "2026-12-07"
+      "dataRevisao": "2026-12-07",
+      "limites": "Compartilha passagem com EV-V18-platao (mesma região); o aspecto que sustenta esta virtude é a parte racional que governa com conhecimento do que convém ao todo."
     },
     {
       "id": "EV-V06-platao",
@@ -485,7 +488,8 @@
       "nivel": "F1",
       "status": "em_revisao",
       "revisor": "Responsável pelo produto (revisão editorial)",
-      "dataRevisao": "2026-12-07"
+      "dataRevisao": "2026-12-07",
+      "limites": "Compartilha passagem com EV-V10-platao (adjacente); o aspecto que sustenta esta virtude é a temperança como harmonia e acordo das partes da alma. Compartilha passagem com EV-V12-platao (mesma região); o aspecto que sustenta esta virtude é a temperança como harmonia das partes da alma."
     },
     {
       "id": "EV-V09-platao",
@@ -514,7 +518,8 @@
       "nivel": "F1",
       "status": "em_revisao",
       "revisor": "Responsável pelo produto (revisão editorial)",
-      "dataRevisao": "2026-12-07"
+      "dataRevisao": "2026-12-07",
+      "limites": "Compartilha passagem com EV-V06-platao (adjacente); o aspecto que sustenta esta virtude é o autodomínio como governo da melhor parte sobre a pior."
     },
     {
       "id": "EV-V12-platao",
@@ -528,7 +533,8 @@
       "nivel": "F1",
       "status": "em_revisao",
       "revisor": "Responsável pelo produto (revisão editorial)",
-      "dataRevisao": "2026-12-07"
+      "dataRevisao": "2026-12-07",
+      "limites": "Compartilha passagem com EV-V06-platao (mesma região); o aspecto que sustenta esta virtude é a coragem como preservação da opinião correta sobre o que temer."
     },
     {
       "id": "EV-V18-platao",
@@ -542,7 +548,8 @@
       "nivel": "F1",
       "status": "em_revisao",
       "revisor": "Responsável pelo produto (revisão editorial)",
-      "dataRevisao": "2026-12-07"
+      "dataRevisao": "2026-12-07",
+      "limites": "Compartilha passagem com EV-V02-platao (mesma região); o aspecto que sustenta esta virtude é a ordem da vida interior quando cada parte faz o que lhe cabe."
     },
     {
       "id": "EV-V36-platao",
@@ -598,7 +605,7 @@
       "tipoRelacao": "direta",
       "nivel": "F1",
       "status": "em_revisao",
-      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão.",
+      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão. Compartilha passagem com EV-V36-socrates (adjacente); o aspecto que sustenta esta virtude é priorizar sabedoria e melhora da alma acima de riqueza e honra. Compartilha passagem com EV-V20-socrates (mesma região); o aspecto que sustenta esta virtude é cuidar da sabedoria e da melhora da alma antes de riqueza e honra.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -613,7 +620,7 @@
       "tipoRelacao": "conceitual",
       "nivel": "F2",
       "status": "em_revisao",
-      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão.",
+      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão. Compartilha passagem com EV-V05-socrates (mesma frase); o aspecto que sustenta esta virtude é o exame da vida para distinguir o que importa do que apenas parece importar. A frase conta como uma fonte, não como duas confirmações independentes.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -628,7 +635,7 @@
       "tipoRelacao": "conceitual",
       "nivel": "F2",
       "status": "em_revisao",
-      "limites": "Rever crenças é leitura do método, não frase do texto. Sócrates não deixou escritos; a fonte é o testemunho de Platão.",
+      "limites": "Rever crenças é leitura do método, não frase do texto. Sócrates não deixou escritos; a fonte é o testemunho de Platão. Compartilha passagem com EV-V03-socrates (mesma frase); o aspecto que sustenta esta virtude é examinar a si e aos outros, com as próprias posições abertas ao diálogo. A frase conta como uma fonte, não como duas confirmações independentes.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -658,7 +665,7 @@
       "tipoRelacao": "conceitual",
       "nivel": "F2",
       "status": "em_revisao",
-      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão.",
+      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão. Compartilha passagem com EV-V36-socrates (mesma região); o aspecto que sustenta esta virtude é permanecer no posto assumido mesmo diante do perigo. Compartilha passagem com EV-V02-socrates (mesma região); o aspecto que sustenta esta virtude é permanecer no posto assumido na hora do perigo.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -673,7 +680,7 @@
       "tipoRelacao": "direta",
       "nivel": "F1",
       "status": "em_revisao",
-      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão.",
+      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão. Compartilha passagem com EV-V44-socrates (mesma frase); o aspecto que sustenta esta virtude é reconhecer que não sabe nem presume saber. A frase conta como uma fonte, não como duas confirmações independentes.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -703,7 +710,7 @@
       "tipoRelacao": "direta",
       "nivel": "F1",
       "status": "em_revisao",
-      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão.",
+      "limites": "Sócrates não deixou escritos; a fonte é o testemunho de Platão. Compartilha passagem com EV-V02-socrates (adjacente); o aspecto que sustenta esta virtude é persistir na busca filosófica apesar da ameaça de morte. Compartilha passagem com EV-V20-socrates (mesma região); o aspecto que sustenta esta virtude é não abandonar a busca filosófica apesar da ameaça de morte.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     },
@@ -718,7 +725,7 @@
       "tipoRelacao": "conceitual",
       "nivel": "F2",
       "status": "em_revisao",
-      "limites": "O tom irônico e a missão divina tensionam a leitura como modéstia. Sócrates não deixou escritos; a fonte é o testemunho de Platão.",
+      "limites": "O tom irônico e a missão divina tensionam a leitura como modéstia. Sócrates não deixou escritos; a fonte é o testemunho de Platão. Compartilha passagem com EV-V33-socrates (mesma frase); o aspecto que sustenta esta virtude é o contraste entre nada saber e pensar que sabe, que expõe o próprio limite. A frase conta como uma fonte, não como duas confirmações independentes.",
       "revisor": "Responsável pelo produto (revisão editorial)",
       "dataRevisao": "2026-12-07"
     }

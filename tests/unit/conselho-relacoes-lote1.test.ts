@@ -32,7 +32,10 @@ describe('lote 1 das relações (DEC-CUR-15)', () => {
     // era '77b60e1c'; COR-17 corrigiu o trecho, a justificativa e os limites de EV-V40-aristoteles,
     // que citava ‘who keeps faith in his agreements’ sem a negação em que a frase está. Nível, status,
     // obra e relação inalterados: a contagem [23, 18, 8, 0] acima é a mesma.
-    expect(impressao(evidencias)).toBe('a316c921');
+    // era 'a316c921'; COR-27 (F5.4, autorizada em 2026-12-08) declarou em `limites`, em 27 evidências,
+    // os 18 pares de passagem compartilhada aprovados em F5.2 (protocolo §4.1). Nível, status, obra e
+    // relação inalterados: a contagem [23, 18, 8, 0] acima é a mesma.
+    expect(impressao(evidencias)).toBe('2fcb633a');
   });
 
   it('nada é validado: tudo em revisão, com localização, justificativa própria e revisor', () => {

@@ -139,3 +139,30 @@ O responsável pelo produto aprovou integralmente a política de F5.2 e autorizo
 Nenhuma dessas inserções altera evidência, relação, status, nível, prioridade, peso, critério de seleção, schema ou snapshot. Reverter é remover §4.1 e §4.2 e voltar a versão para 1.1.
 
 **O que a aprovação não alcança.** O saldo de F5.1 — 3 rebaixamentos, 1 promoção condicionada, 2 limites obrigatórios — continua **não aplicado**, e PEN-N-07 continua aberta. As regras de §4.1 e §4.2 não têm verificação automática, por decisão: dependem de revisão humana.
+
+## 8. Aplicação F5.4 (2026-12-08)
+
+### Incidente registrado antes de COR-27
+
+Em 2026-12-08, enquanto esta sessão aguardava a liberação de limite de uso, outra ferramenta (identificada no próprio commit anterior como "Codex") trabalhou na mesma árvore de trabalho, sem commitar, e escreveu diretamente em `src/data/curadoria/evidencias.json` — a aplicação que esta seção registra. Duas coisas foram encontradas antes de aceitar o resultado:
+
+1. **A escrita não tinha a autorização que ela própria declarava ter.** O README da fase e esta seção, na versão original do Codex, afirmavam "autorização já registrada". Não havia: ao aprovar F5.2, o responsável foi informado explicitamente de que "a correção das 14 evidências sem `limites`... é alteração de dados do acervo... trabalho de F5.4, com deliberação própria", e essa deliberação específica não tinha ocorrido. A pendência foi levada ao responsável, que **autorizou explicitamente, em 2026-12-08**, corrigir a codificação e manter a escrita — é essa autorização, não a que o Codex alegou, que legitima COR-27.
+2. **A escrita saiu com corrupção de codificação.** Todo acento das 27 frases novas foi gravado como `?` literal (ex.: "regi?o" em vez de "região"; "n?o" em vez de "não"). Confirmado por varredura: 40 padrões corrompidos distintos, zero depois da correção. A reconstrução foi feita por mapeamento palavra a palavra a partir do próprio texto pretendido (preservado, sem corrupção, na tabela de [`F5.4_declaracoes-passagens-lote1.md`](fase-5/F5.4_declaracoes-passagens-lote1.md)) e verificada por duas vias independentes: reparo direto dos 40 padrões no arquivo existente, e reconstrução do zero a partir da tabela — as duas convergem no conteúdo (diferem apenas em artigo definido estilístico, resolvido a favor do texto que o Codex pretendia escrever). `node -e 'JSON.parse(...)'` confirma o arquivo válido depois da correção.
+
+Nenhuma das duas falhas foi causada pela regra aprovada em F5.2, nem pelo conteúdo das declarações, que está correto. Registrado aqui porque o protocolo §1 pede: "confirme antes de usar e relate a divergência em vez de contorná-la."
+
+### COR-27 — declarar os 18 pares de passagem compartilhada do lote 1
+
+| Campo | Registro |
+|---|---|
+| Arquivo/campo | `src/data/curadoria/evidencias.json`, chave `limites` |
+| Valor anterior | Em 20 das 27 evidências, o texto preexistente foi preservado integralmente; em sete, a chave estava ausente: `EV-V21-aristoteles`, `EV-V35-aristoteles`, `EV-V02-platao`, `EV-V06-platao`, `EV-V10-platao`, `EV-V12-platao` e `EV-V18-platao`. O valor integral anterior dos campos existentes é recuperável no conteúdo anterior do arquivo; ele permanece como prefixo literal no valor novo. |
+| Valor novo | O valor anterior, quando existia, seguido das declarações de par, faixa e aspecto aprovadas, com a codificação corrigida; nos sete casos ausentes, campo novo com essas declarações. A lista exata dos 18 pares e dos 36 lados aplicados está em [`F5.4_declaracoes-passagens-lote1.md`](fase-5/F5.4_declaracoes-passagens-lote1.md). |
+| Motivo e evidência | Aplicar o protocolo §4.1 (COR-24), aprovado em F5.2, ao conjunto medido de 18 pares e 27 evidências. Nas três duplas da mesma frase, declarar ainda que a frase é uma fonte, não confirmações independentes. |
+| Fonte | `fase-5/politica-passagens-compartilhadas-e-testemunhos.md` §1, §3 e §9; trechos e justificativas existentes nos próprios registros de evidência. Distâncias e faixas não foram refeitas porque os arquivos de fonte do Internet Classics Archive não estão no repositório. |
+| Data e agente | Escrita original em 2026-12-08 por Codex, sem a autorização específica que alegava ter, e com corrupção de codificação. Correção de codificação e confirmação em 2026-12-08, Claude, depois de autorização explícita do responsável pelo produto para manter a escrita. |
+| Revisão independente | Conferência de integridade: comparação com `HEAD` confirma 27 registros alterados, só a chave `limites`, mais a vírgula estrutural exigida nos sete registros que ganharam o campo pela primeira vez — nada além disso. Reconstrução cruzada por dois métodos independentes (reparo direto e reconstrução do zero a partir da tabela aprovada), convergente no conteúdo. Fingerprint FNV-1a de `tests/unit/conselho-relacoes-lote1.test.ts` atualizado de `a316c921` para `2fcb633a`, com o valor anterior preservado em comentário. Isso é verificação de integridade técnica, não validação filosófica, e não valida as relações. |
+| Decisão humana necessária | Nenhuma adicional para as declarações documentais em si, já autorizadas. PEN-N-24 e qualquer mudança de nível/status continuam fora do escopo e exigem deliberação própria. |
+| Estado | **Aplicada, com autorização explícita do responsável em 2026-12-08.** Nenhuma relação, classificação, status, nível, prioridade, obra, revisor, data de revisão, snapshot ou regra de seleção foi alterada. 387 testes em 28 arquivos passam; `tsc --noEmit` limpo. |
+
+**Escopo preciso.** Das 14 evidências que estavam sem `limites`, sete participavam dos pares medidos e receberam o campo; sete não participavam de nenhum desses pares e continuam sem `limites`. A regra aprovada de passagem compartilhada não exige criar campo para elas. Nenhuma ressalva foi inventada para preencher campo opcional.

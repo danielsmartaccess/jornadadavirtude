@@ -8,7 +8,7 @@
 
 O Conselho de Sabedoria não é uma lista de nomes célebres nem um mecanismo de produzir respostas que pareçam sábias. É uma biblioteca de perspectivas, em que cada voz tem contexto, cada relação tem fundamento, cada fonte tem procedência e cada divergência pode ser examinada.
 
-Este diretório existe para que a evolução dessa biblioteca seja **cumulativa, documentada e reversível**. Nada aqui altera dado: tudo aqui registra, acompanha e propõe.
+Este diretório existe para que a evolução dessa biblioteca seja **cumulativa, documentada e reversível**. As propostas e revisões registram e acompanham o trabalho; alterações no acervo só ocorrem quando uma etapa ou decisão as autoriza explicitamente. Na Fase 5, F5.4 aplicou apenas declarações documentais em `limites` de evidências do lote 1 (COR-27), sem mudar relações, níveis, status ou seleção.
 
 ## Princípio
 

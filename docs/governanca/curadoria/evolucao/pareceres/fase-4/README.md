@@ -15,7 +15,7 @@ Em particular:
 
 - **Parecer não é decisão.** Nenhuma conclusão destes arquivos vale como decisão do projeto até ser deliberada pelo responsável pelo produto e registrada em `historico-decisoes.md` ou no ADR correspondente.
 - **Parecer não é evidência conferida.** Onde um parecer propõe nível F1–F4, é proposta. A escala só é preenchida por revisão individual, e `em_revisao` numa evidência não valida a relação.
-- **Quatro dos cinco não foram contestados.** A contestação independente desta fase (`RT_contestacao_frente_a.md`) incidiu sobre a **Frente A**, que é a auditoria do patrimônio, cujos produtos são as quatro matrizes e os dois registros — **não** sobre os pareceres B, C1, C2 e D. O protocolo §8 pede revisão cruzada antes de uma conclusão virar recomendação, e para esses quatro ela ainda não ocorreu.
+- **C1, C2 e D passaram por contestação independente em F5.3.** A contestação original desta fase (`RT_contestacao_frente_a.md`) incidiu sobre a **Frente A**. A revisão de C1, C2 e D está em `../../fase-5/F5.3_revisao-cruzada-C1-C2-D.md`, com as divergências abertas DIV-38 a DIV-48 em `../../registro-divergencias.md` §8. Isso cumpre a revisão cruzada do protocolo §8; não aprova os pareceres nem resolve as decisões humanas. O parecer B não integrou F5.3.
 - **Divergências foram preservadas, não harmonizadas.** A contestação está publicada como documento independente, com o texto que contesta intacto ao lado dela. Onde as conclusões se opõem, as duas ficam legíveis. Não foi feita nenhuma edição para fazê-las concordar.
 
 ## Os cinco pareceres
