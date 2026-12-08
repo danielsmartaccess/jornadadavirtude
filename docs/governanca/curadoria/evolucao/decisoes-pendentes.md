@@ -15,14 +15,51 @@
 | DH-T, transversais | 21 | 6 | 15 |
 | DH-L, lote de legados e candidatos | 12 | 0 | 12 |
 | DH-H, pontuais de referências | 6 | 0 | 6 |
-| PEN-N, achados da Fase 4 | 24 | 4 | 20 |
-| **Total** | **63** | **10** | **53** |
+| PEN-N, achados da Fase 4 | 24 | 9 | 15 |
+| **Total** | **63** | **15** | **48** |
 
 Resolvidos até aqui: DH-T-01 (DEC-CUR-11), DH-T-02 (DEC-CUR-12), DH-T-03 (DEC-CUR-13, **em parte**), DH-T-04 (DEC-CUR-14, **em parte**), DH-T-05 (aplicada, sem registro), DH-T-12 (aplicada, sem registro) e PEN-N-06 (Wikipédia; decidida em 2026-12-07, aguardando número de DEC).
 
 Os itens PEN-N-07 a PEN-N-19 vêm dos pareceres das frentes B, C1, C2 e D e **ainda não passaram pela contestação independente** prevista no protocolo §8. São registrados como pendências para não se perderem, não como conclusões firmadas.
 
+## Deliberações do parecer consolidado da Fase 4 (2026-12-07)
+
+O responsável pelo produto emitiu parecer consolidado sobre os cinco pareceres, o índice e as quatro matrizes. O que ele **decidiu** entra abaixo; o que ele **recomendou sem decidir** permanece na fila como pendência, com a recomendação registrada na ficha.
+
+| Item | Decisão | Efeito |
+|---|---|---|
+| PR da Fase 4 | **não abrir ainda** | a branch fica publicada, sem PR, até a deliberação metodológica |
+| Integridade referencial ≠ integridade curatorial | **distinção aceita** | não se declara o acervo íntegro por haver IDs válidos |
+| PEN-N-21, coerência obra–evidência–relação | **aceita; a verificação deve entrar no conjunto de testes de curadoria** | pendente de execução; não feita nesta entrega |
+| PEN-N-11, passagem compartilhada | **regra absoluta recusada**; adotada regra mais exigente, ver abaixo | entrega F5.2 |
+| PEN-N-24, F4 de `EV-V40-aristoteles` | **fica aberta**; sem rebaixamento automático | conferir o livro V antes |
+| PEN-N-10, teto por testemunho único | **não aprovado como teto universal** enquanto a régua de F1 não for decidida | depende de F5.1 |
+| Paginação e tradução | **não inventar paginação; não retraduzir citação inglesa como se fosse edição em português**; o texto exibido deve corresponder à edição identificada | vale para todos os lotes |
+| PEN-N-13, os seis nomes | **nenhum cadastrado agora** — Buda, Krishna, Jesus, Ganesha, Shiva, Lobsang Rampa | ver as rotas alternativas em cada ficha |
+| PEN-N-15-A, quantos lotes | **mantidos os cinco da DEC-CUR-15** até deliberação explícita | a divisão em três do parecer B fica registrada como proposta |
+| Campos de gênero, origem e período | **não criar no sistema** para facilitar estatística | a auditoria segue medindo com critério declarado e contestável |
+| PEN-N-16, `literatura-artes` | **prioridade da próxima etapa de curadoria, sem habilitar ninguém por antecipação** | segue aberta quanto a quem |
+| PEN-N-19, catálogo sem "Cuidado" | **não alterar o catálogo das 48 como reação imediata**; investigação própria, separada da habilitação | segue aberta |
+| Candidatos | ordem do parecer D é **prioridade de pesquisa, não lista de habilitação** | Gyekye, Al-Ghazali, Śāntideva, Tiruvalluvar, Freire, Ibn Miskawayh, Maimônides, Rumi |
+| Reordenar universo principal de candidato | **vedado** — seria manipulação da medição e afetaria a seleção | — |
+
+**Regra de passagem compartilhada, como decidida** (substitui a proposta do parecer B, que seria no máximo uma F1 por passagem):
+
+1. A passagem compartilhada **deve ser declarada** na evidência.
+2. Cada relação apresenta **justificativa própria**.
+3. A justificativa precisa **demonstrar qual aspecto textual** sustenta aquela virtude.
+4. A mesma frase **não pode ser tratada como duas confirmações independentes**.
+5. F1 é atribuído **individualmente**, sem benefício automático por repetição.
+
+Não há proibição absoluta: uma passagem pode sustentar duas virtudes de modo explícito e independente.
+
+**Três correções de dados que o parecer nomeou como candidatas a deliberações isoladas**, e que por isso **não** foram aplicadas: vincular `lao-tse` a `tradicao-daoismos`; preencher `registrosNoCatalogo` de `tradicao-confucionismos` com `confucio`; e a advertência sobre Lobsang Rampa em `tradicao-budismos`. Nenhuma deve ser misturada com mudança de schema ou de seleção.
+
+**Roteiro da Fase 5, como definido:** F5.1 deliberação da régua F1–F4 → F5.2 política de passagens compartilhadas e testemunhos → F5.3 revisão cruzada de C1, C2 e D → F5.4 pendências documentais do lote 1 → F5.5 planejamento do lote 2 → F5.6 execução do lote 2. **Os lotes de 140 relações não começam antes de F5.1.**
+
 **Resolvidos em 2026-12-07, segunda rodada:** PEN-N-07 (critério de F1 — COR-18), PEN-N-20 (separação das escalas — COR-19) e PEN-N-12 (política de figuras fundadoras e de culto — minuta `politica-figuras-fundadoras-e-de-culto.md`, aguardando deliberação). PEN-N-08 foi resolvido **em parte** por COR-17: o defeito de redação está corrigido, e o que restou dele virou PEN-N-24.
+
+**Terceira rodada, pelo parecer consolidado:** PEN-N-11 (regra de passagem compartilhada decidida, redação pendente em F5.2), PEN-N-13 (nenhum dos seis cadastrado), PEN-N-15-A (mantidos cinco lotes), PEN-N-21 (distinção aceita; teste pendente de execução) e PEN-N-19 (decidido não alterar o catálogo agora; a investigação segue aberta). **PEN-N-07 tem proposta formal em `fase-5/proposta-regua-f1-f4.md`, aguardando deliberação** — a alteração já está na branch por COR-18, e a proposta traz a evidência e o caminho de reversão.
 
 Os itens PEN-N-20 a PEN-N-23 vêm da contestação independente da Frente A, que já ocorreu. Os nove achados da Frente A sobreviveram no núcleo; o que a contestação derrubou está em `registro-correcoes.md` §4 e em `registro-divergencias.md`.
 
