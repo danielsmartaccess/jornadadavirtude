@@ -56,6 +56,8 @@ Nenhum agente aprova relação, habilita candidato ou altera a seleção. Isso �
 | `registro-correcoes.md` | o que já foi corrigido, com valor anterior | à mão, nunca apagando linha |
 | `registro-divergencias.md` | divergências não resolvidas, com as duas posições | à mão |
 | `decisoes-pendentes.md` | fila de decisões humanas, com alternativas | à mão |
+| `politica-figuras-fundadoras-e-de-culto.md` | critério para fundadores e objetos de culto | à mão — **minuta, não vigente** |
+| `pareceres/fase-4/` | os cinco pareceres da Fase 4, cópia preservada | **subsídio, não decisão** |
 | `relatorio-evolucao.md` | diagnóstico consolidado de cada rodada | à mão, por rodada |
 
 As quatro matrizes são geradas por `scratchpad/fase4/gerar-matrizes.mjs` e **não devem ser editadas à mão**: edição manual produz número que não corresponde aos dados. Movê-las para o mecanismo de relatórios do projeto, como já acontece com `../inventario-relacoes-v1.md`, é a próxima melhoria recomendada.
