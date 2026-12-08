@@ -30,7 +30,7 @@ O responsável pelo produto emitiu parecer consolidado sobre os cinco pareceres,
 |---|---|---|
 | PR da Fase 4 | **não abrir ainda** | a branch fica publicada, sem PR, até a deliberação metodológica |
 | Integridade referencial ≠ integridade curatorial | **distinção aceita** | não se declara o acervo íntegro por haver IDs válidos |
-| PEN-N-21, coerência obra–evidência–relação | **aceita; a verificação deve entrar no conjunto de testes de curadoria** | pendente de execução; não feita nesta entrega |
+| PEN-N-21, coerência obra–evidência–relação | **aceita; a verificação deve entrar no conjunto de testes de curadoria** | **implementada** em `src/domain/curadoria.ts` e `tests/unit/curadoria-coerencia-obra.test.ts`; a decisão sobre o caso `EV-V47-platao` segue aberta |
 | PEN-N-11, passagem compartilhada | **regra absoluta recusada**; adotada regra mais exigente, ver abaixo | entrega F5.2 |
 | PEN-N-24, F4 de `EV-V40-aristoteles` | **fica aberta**; sem rebaixamento automático | conferir o livro V antes |
 | PEN-N-10, teto por testemunho único | **não aprovado como teto universal** enquanto a régua de F1 não for decidida | depende de F5.1 |
@@ -305,6 +305,16 @@ As partes **não** resolvidas de DH-T-03 e DH-T-04 seguem abertas: o corpus expl
 **Alternativas.** (a) Criar a verificação e, onde a obra da evidência for pertinente e a da relação não, corrigir o `workIds` da relação — o que toca `thinker-virtues.json`. (b) Criar só a verificação, como aviso, e tratar os casos um a um. (c) Nada.
 
 **Recomendação.** (b) agora e (a) no mesmo lote em que DH-T-03 e DH-T-04 forem resolvidos, porque os três mexem no mesmo arquivo.
+
+### Estado: alternativa (b) implementada em 2026-12-07
+
+`coerenciaObraRelacao` e `incoerenciasObraRelacao`, em `src/domain/curadoria.ts`, classificam a obra de cada evidência frente às `workIds` da relação em cinco situações: `coerente`, `relacao_sem_obra`, `descricao_nao_comparavel`, `fora_da_relacao` e `sem_obra`. **É aviso, não gate:** `problemasDaEvidencia` não consulta a função e nenhuma situação retira relação da seleção. Se tivesse entrado no gate, `EV-V47-platao` passaria a constar como problema e a própria suite exigiria mudar dado que não foi autorizado mudar.
+
+**Distribuição medida nas 49:** 39 `coerente`, 9 `relacao_sem_obra` (as de Sócrates, rota prevista enquanto PEN-N-05 não for decidida), 1 `descricao_nao_comparavel` (`EV-V47-platao`), **0 `fora_da_relacao`**, 0 `sem_obra`.
+
+`tests/unit/curadoria-coerencia-obra.test.ts`, 9 testes, fixa esse estado: divergença dura nova quebra a suite, e a exceção conhecida está nomeada com a pendência que a cobre. Um dos testes prova a deteção com dados fictícios, e a deteção foi verificada também por mutação temporária dos dados reais: trocar `obraId` de `EV-V01-aristoteles` de W01 para W02 faz três testes falharem nomeando a evidência. Dado restaurado e impressão digital reconferida.
+
+**O que segue aberto:** a decisão sobre `EV-V47-platao`. A passagem citada existe e é do Banquete; é a relação que declara W02 e W03. As rotas são cadastrar o Banquete em `works.json`, corrigir o `workIds` da relação, ou manter e declarar — e as duas primeiras tocam arquivos que esta rodada não autorizou alterar.
 
 ### PEN-N-22 — Campos que o protocolo §4 chama de mínimos estão ausentes em quase todas as evidências (P2)
 
