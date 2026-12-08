@@ -185,15 +185,28 @@ const ESPESSURA_ANEL: Record<EstadoAnel, { width: number; dash?: string; opacity
   nenhuma: { width: 0.75, opacity: 0.35 },
 };
 
-/** Assinatura da virtude: os sete anéis, cada um com a espessura do tipo de relação (primária, secundária, contextual ou nenhuma). A forma diz o tipo; a cor só acompanha a família. */
-export function AssinaturaVirtude({ cor, relacoes, size = 128, rotulo = 'assinatura', animado = false }: { cor: string; relacoes: { dimensionOrder: number; tipo: TipoRelacaoDimensao }[]; size?: number; rotulo?: string; animado?: boolean }) {
+/** Assinatura da virtude: os sete anéis, cada um com a espessura do tipo de relação (primária, secundária, contextual ou nenhuma).
+ * A forma diz o tipo. A cor, por padrão, acompanha a família (`cor`); com `coresDosCorpos`, cada anel usa a cor fixa do seu
+ * corpo (mesma identidade cromática de `AneisDimensao`), já que o anel na posição i representa o corpo de ordem i + 1. */
+export function AssinaturaVirtude({ cor, relacoes, size = 128, rotulo = 'assinatura', animado = false, coresDosCorpos = false }: { cor: string; relacoes: { dimensionOrder: number; tipo: TipoRelacaoDimensao }[]; size?: number; rotulo?: string; animado?: boolean; coresDosCorpos?: boolean }) {
   const estados = estadosDosAneis(relacoes);
   return (
     <Base size={size} color={cor} dado={rotulo}>
       {estados.map((estado, i) => {
         const cfg = ESPESSURA_ANEL[estado];
         return (
-          <circle key={i} cx="24" cy="24" r={22 - 3 * i} strokeWidth={cfg.width} strokeDasharray={cfg.dash} opacity={cfg.opacity} className={animado ? 'anel-animado' : undefined} style={animado ? atraso(i) : undefined} />
+          <circle
+            key={i}
+            cx="24"
+            cy="24"
+            r={22 - 3 * i}
+            stroke={coresDosCorpos ? corDoCorpo(i + 1) : undefined}
+            strokeWidth={cfg.width}
+            strokeDasharray={cfg.dash}
+            opacity={cfg.opacity}
+            className={animado ? 'anel-animado' : undefined}
+            style={animado ? atraso(i) : undefined}
+          />
         );
       })}
     </Base>

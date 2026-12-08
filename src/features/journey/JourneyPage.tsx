@@ -73,7 +73,7 @@ export function JourneyPage() {
           {virtude && (
             <span className="flex items-center gap-2">
               <EmblemaVirtude virtueId={virtude.id} cor={corDaFamilia(virtude.familyId)} size={34} />
-              <AssinaturaVirtude cor={corDaFamilia(virtude.familyId)} relacoes={relacoesDeAnel(virtude.id)} size={56} />
+              <AssinaturaVirtude cor={corDaFamilia(virtude.familyId)} relacoes={relacoesDeAnel(virtude.id)} size={56} coresDosCorpos />
             </span>
           )}
           <span className="meta">

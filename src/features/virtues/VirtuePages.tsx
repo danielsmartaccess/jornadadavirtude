@@ -145,7 +145,7 @@ export function VirtuesPage() {
                     <div className="flex items-start gap-3">
                       <EmblemaVirtude virtueId={v.id} cor={corDaFamilia(v.familyId)} size={48} />
                       <h3 className="min-w-0 flex-1 uppercase tracking-wide">{v.name}</h3>
-                      <AssinaturaVirtude cor={corDaFamilia(v.familyId)} relacoes={relacoesDeAnel(v.id)} size={80} />
+                      <AssinaturaVirtude cor={corDaFamilia(v.familyId)} relacoes={relacoesDeAnel(v.id)} size={80} coresDosCorpos />
                     </div>
                     <p>{v.definition}</p>
                     <p className="meta mt-2">Conhecer esta virtude →</p>
@@ -172,7 +172,7 @@ export function VirtuePage() {
         <div className="mt-4 flex flex-wrap items-end gap-5">
           <EmblemaVirtude virtueId={virtue.id} cor={corDaFamilia(virtue.familyId)} size={104} />
           <SimboloFamilia familyId={virtue.familyId} size={48} />
-          <AssinaturaVirtude cor={corDaFamilia(virtue.familyId)} relacoes={relacoesDeAnel(virtue.id)} size={128} animado />
+          <AssinaturaVirtude cor={corDaFamilia(virtue.familyId)} relacoes={relacoesDeAnel(virtue.id)} size={128} animado coresDosCorpos />
           <p className="meta max-w-legenda">Os anéis são as sete dimensões. A espessura mostra o tipo de relação: primária, secundária, contextual ou sem relação registrada.</p>
         </div>
         <div className="mt-5 flex flex-wrap gap-3">
