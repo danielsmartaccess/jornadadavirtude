@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prancha de prévia · Sete dimensões</title>
+  <style>
+    :root { color-scheme: light; --bg:#efebe3; --fg:#1c1a18; --muted:#5c5650; --accent:#9a4c2a; --line:#c8c0b3; --panel:#e6e0d4; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:clamp(20px,5vw,56px); background:var(--bg); color:var(--fg); font:18px/1.45 Georgia,"Times New Roman",serif; }
+    main { max-width:1040px; margin:auto; }
+    header { border-bottom:1px solid var(--line); padding-bottom:22px; margin-bottom:22px; }
+    .eyebrow,.label,.index { font:600 12px/1.3 ui-monospace,Consolas,monospace; letter-spacing:.08em; text-transform:uppercase; }
+    .eyebrow { color:var(--accent); }
+    h1 { margin:8px 0; font-size:clamp(30px,5vw,48px); line-height:1.05; font-weight:400; }
+    header p { max-width:68ch; margin:10px 0 0; color:var(--muted); }
+    .legend { display:flex; flex-wrap:wrap; gap:14px 28px; margin:18px 0 26px; color:var(--muted); font-size:15px; }
+    .legend b { color:var(--fg); }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .item { border:1px solid var(--line); background:var(--panel); padding:16px; min-width:0; }
+    h2 { display:flex; align-items:baseline; gap:10px; font-size:19px; font-weight:400; margin:0 0 12px; }
+    .index { color:var(--accent); }
+    .pair { display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:100px; }
+    .sample { display:flex; align-items:center; gap:12px; min-width:0; }
+    .sample img { flex:none; display:block; }
+    .label { color:var(--muted); white-space:nowrap; }
+    .notes { margin-top:24px; border-top:1px solid var(--line); padding-top:18px; color:var(--muted); font-size:15px; }
+    .notes b { color:var(--fg); }
+    @media (max-width:700px) { .grid { grid-template-columns:1fr; } .pair { justify-content:flex-start; gap:clamp(20px,10vw,64px); } }
+    @media (max-width:400px) { .pair { gap:10px; } .sample { gap:7px; } .label { font-size:10px; } }
+  </style>
+</head>
+<body><main>
+  <header>
+    <div class="eyebrow">Jornada da Virtude · dire&ccedil;&atilde;o de arte</div>
+    <h1>Prévia de tamanho 2×</h1>
+    <p>Os sete desenhos abaixo foram extra&iacute;dos diretamente do SVG <code>AneisDimensao</code>. A composi&ccedil;&atilde;o n&atilde;o mudou; a proposta aumenta o tamanho de apresenta&ccedil;&atilde;o e os tra&ccedil;os proporcionalmente. Os arquivos originais permanecem preservados, e o app usa agora os SVGs propostos em 2x.</p>
+  </header>
+  <div class="legend"><span><b>Antes:</b> 44 px no catálogo de dimensões</span><span><b>Agora:</b> 88 px (2×)</span></div>
+  <section class="grid" aria-label="Comparativo dos sete desenhos">
+      <article class="item">
+        <h2><span class="index">01</span> Etéreo-físico</h2>
+        <div class="pair">
+          <div class="sample"><span class="label">Antes · 44 px</span><img src="../../public/images/dimensoes/originais/dim01-eterico-fisico.svg" width="44" height="44" alt="Aneis da dimensao 1, 44 pixels"></div>
+          <div class="sample"><span class="label">Agora · 88 px</span><img src="../../public/images/dimensoes/proposta-2x/dim01-eterico-fisico.svg" width="88" height="88" alt="Aneis da dimensao 1, 88 pixels"></div>
+        </div>
+      </article>
+      <article class="item">
+        <h2><span class="index">02</span> Vital ou energético</h2>
+        <div class="pair">
+          <div class="sample"><span class="label">Antes · 44 px</span><img src="../../public/images/dimensoes/originais/dim02-vital.svg" width="44" height="44" alt="Aneis da dimensao 2, 44 pixels"></div>
+          <div class="sample"><span class="label">Agora · 88 px</span><img src="../../public/images/dimensoes/proposta-2x/dim02-vital.svg" width="88" height="88" alt="Aneis da dimensao 2, 88 pixels"></div>
+        </div>
+      </article>
+      <article class="item">
+        <h2><span class="index">03</span> Emocional ou psicológico</h2>
+        <div class="pair">
+          <div class="sample"><span class="label">Antes · 44 px</span><img src="../../public/images/dimensoes/originais/dim03-emocional-psicologico.svg" width="44" height="44" alt="Aneis da dimensao 3, 44 pixels"></div>
+          <div class="sample"><span class="label">Agora · 88 px</span><img src="../../public/images/dimensoes/proposta-2x/dim03-emocional-psicologico.svg" width="88" height="88" alt="Aneis da dimensao 3, 88 pixels"></div>
+        </div>
+      </article>
+      <article class="item">
+        <h2><span class="index">04</span> Mental concreto</h2>
+        <div class="pair">
+          <div class="sample"><span class="label">Antes · 44 px</span><img src="../../public/images/dimensoes/originais/dim04-mental-concreto.svg" width="44" height="44" alt="Aneis da dimensao 4, 44 pixels"></div>
+          <div class="sample"><span class="label">Agora · 88 px</span><img src="../../public/images/dimensoes/proposta-2x/dim04-mental-concreto.svg" width="88" height="88" alt="Aneis da dimensao 4, 88 pixels"></div>
+        </div>
+      </article>
+      <article class="item">
+        <h2><span class="index">05</span> Mente pura</h2>
+        <div class="pair">
+          <div class="sample"><span class="label">Antes · 44 px</span><img src="../../public/images/dimensoes/originais/dim05-mente-pura.svg" width="44" height="44" alt="Aneis da dimensao 5, 44 pixels"></div>
+          <div class="sample"><span class="label">Agora · 88 px</span><img src="../../public/images/dimensoes/proposta-2x/dim05-mente-pura.svg" width="88" height="88" alt="Aneis da dimensao 5, 88 pixels"></div>
+        </div>
+      </article>
+      <article class="item">
+        <h2><span class="index">06</span> Intuição</h2>
+        <div class="pair">
+          <div class="sample"><span class="label">Antes · 44 px</span><img src="../../public/images/dimensoes/originais/dim06-intuicao.svg" width="44" height="44" alt="Aneis da dimensao 6, 44 pixels"></div>
+          <div class="sample"><span class="label">Agora · 88 px</span><img src="../../public/images/dimensoes/proposta-2x/dim06-intuicao.svg" width="88" height="88" alt="Aneis da dimensao 6, 88 pixels"></div>
+        </div>
+      </article>
+      <article class="item">
+        <h2><span class="index">07</span> Vontade</h2>
+        <div class="pair">
+          <div class="sample"><span class="label">Antes · 44 px</span><img src="../../public/images/dimensoes/originais/dim07-vontade.svg" width="44" height="44" alt="Aneis da dimensao 7, 44 pixels"></div>
+          <div class="sample"><span class="label">Agora · 88 px</span><img src="../../public/images/dimensoes/proposta-2x/dim07-vontade.svg" width="88" height="88" alt="Aneis da dimensao 7, 88 pixels"></div>
+        </div>
+      </article>
+  </section>
+  <section class="notes">
+    <b>Outros pontos de uso encontrados:</b> detalhe da dimensao 88 → 176 px; histórico 36 → 72 px; assinatura de relacoes nos cards de virtude 40 → 80 px e nos detalhes da virtude 64 → 128 px. As assinaturas de virtude seguem as relacoes cadastradas e n&atilde;o fazem parte dos sete arquivos individuais desta prancha.
+  </section>
+</main></body></html>
